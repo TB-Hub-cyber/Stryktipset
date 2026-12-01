@@ -1,34 +1,34 @@
 {
-  "fetchedAt": "2026-11-30T12:33:42Z",
+  "fetchedAt": "2026-12-01T05:17:00Z",
   "draw": {
     "draws": [
       {
         "productName": "Stryktipset",
         "seasonLastDraw": false,
         "productId": 1,
-        "currentNetSale": "11647848,00",
-        "regCloseDescription": "Stryktipset v 48, stänger 2026-11-28 15:59",
+        "currentNetSale": "509636,00",
+        "regCloseDescription": "Stryktipset v 49, stänger 2026-12-05 15:59",
         "extraInfo": null,
-        "drawNumber": 4981,
+        "drawNumber": 4982,
         "betIndex": 0,
         "drawState": "Open",
         "drawStateId": 2,
         "regBetDisabled": "NotDisabled",
-        "regOpenTime": "2026-11-22T19:00:00+01:00",
-        "regCloseTime": "2026-11-28T15:59:00+01:00",
-        "cancelCloseTime": "2026-11-28T16:00:00+01:00",
+        "regOpenTime": "2026-11-30T07:00:00+01:00",
+        "regCloseTime": "2026-12-05T15:59:00+01:00",
+        "cancelCloseTime": "2026-12-05T16:00:00+01:00",
         "sport": {
           "id": 1,
           "type": 1,
           "name": "Fotboll"
         },
-        "drawComment": "Stryktipset v. 2026-48",
-        "bombenDrawNum": 991,
+        "drawComment": "Stryktipset v. 2026-49",
+        "bombenDrawNum": 992,
         "relatedDraws": [
           {
             "productId": 23,
-            "drawNumber": 991,
-            "regCloseTime": "2026-11-28T15:59:00+01:00"
+            "drawNumber": 992,
+            "regCloseTime": "2026-12-05T15:59:00+01:00"
           }
         ],
         "rowPrice": "1,00",
@@ -37,36 +37,36 @@
           {
             "cancelled": false,
             "eventComment": "",
-            "eventDescription": "Ipswich - Aston V",
+            "eventDescription": "Brentford - Man City",
             "extraInfo": null,
             "eventNumber": 1,
             "eventTypeId": 1,
             "participantType": "Team",
             "match": {
-              "matchId": 99063,
-              "matchStart": "2026-11-28T18:30:00+01:00",
+              "matchId": 99667,
+              "matchStart": "2026-12-05T21:00:00+01:00",
               "status": "Inte startat",
               "statusId": 0,
               "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:47+01:00",
+              "statusTime": "2026-11-27T14:27:51+01:00",
               "coverage": 0,
               "participants": [
                 {
-                  "id": 110,
+                  "id": 80,
                   "type": "home",
-                  "name": "Ipswich",
-                  "shortName": "IPS",
-                  "mediumName": "Ipswich",
+                  "name": "Brentford",
+                  "shortName": "BRE",
+                  "mediumName": "Brentford",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
                 },
                 {
-                  "id": 84,
+                  "id": 2,
                   "type": "away",
-                  "name": "Aston Villa",
-                  "shortName": "AST",
-                  "mediumName": "Aston V",
+                  "name": "Manchester City",
+                  "shortName": "MNC",
+                  "mediumName": "Man City",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
@@ -84,62 +84,62 @@
               "result": []
             },
             "odds": {
-              "one": "3,55",
+              "one": "3,70",
               "x": "4,00",
-              "two": "2,02"
+              "two": "1,96"
             },
             "favouriteOdds": {
-              "one": "27.44",
-              "x": "24.35",
-              "two": "48.22"
+              "one": "26.23",
+              "x": "24.26",
+              "two": "49.51"
             },
             "startOdds": {
-              "one": "3,45",
-              "x": "3,95",
-              "two": "2,04"
+              "one": "3,70",
+              "x": "4,00",
+              "two": "1,96"
             },
             "betMetrics": {
               "eventTypeId": 1,
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
-                    "odds": "3,55",
-                    "favouriteOdds": "27,44",
-                    "startOdds": "3,45"
+                    "odds": "3,70",
+                    "favouriteOdds": "26,23",
+                    "startOdds": "3,70"
                   },
                   "distribution": {
-                    "distribution": "19",
-                    "refDistribution": "19"
+                    "distribution": "48",
+                    "refDistribution": "48"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
                     "odds": "4,00",
-                    "favouriteOdds": "24,35",
-                    "startOdds": "3,95"
+                    "favouriteOdds": "24,26",
+                    "startOdds": "4,00"
                   },
                   "distribution": {
-                    "distribution": "26",
-                    "refDistribution": "26"
+                    "distribution": "22",
+                    "refDistribution": "22"
                   }
                 },
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "2,02",
-                    "favouriteOdds": "48,22",
-                    "startOdds": "2,04"
+                    "odds": "1,96",
+                    "favouriteOdds": "49,51",
+                    "startOdds": "1,96"
                   },
                   "distribution": {
-                    "distribution": "55",
-                    "refDistribution": "55"
+                    "distribution": "30",
+                    "refDistribution": "30"
                   }
                 }
               ]
@@ -147,44 +147,44 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "19",
-              "x": "26",
-              "two": "55",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "19",
-              "refX": "26",
-              "refTwo": "55",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
+              "one": "48",
+              "x": "22",
+              "two": "30",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "48",
+              "refX": "22",
+              "refTwo": "30",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
               {
                 "provider": "BetRadar",
                 "type": "Normal",
-                "id": "72221422"
+                "id": "72221460"
               },
               {
                 "provider": "Kambi",
                 "type": "Normal",
-                "id": "1028072774"
+                "id": "1028072733"
               }
             ]
           },
           {
             "cancelled": false,
             "eventComment": "",
-            "eventDescription": "Man Utd - Brentford",
+            "eventDescription": "Man Utd - Coventry",
             "extraInfo": null,
             "eventNumber": 2,
             "eventTypeId": 1,
             "participantType": "Team",
             "match": {
-              "matchId": 99032,
-              "matchStart": "2026-11-28T16:00:00+01:00",
+              "matchId": 99669,
+              "matchStart": "2026-12-05T16:00:00+01:00",
               "status": "Inte startat",
               "statusId": 0,
               "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:26+01:00",
+              "statusTime": "2026-11-27T14:27:52+01:00",
               "coverage": 0,
               "participants": [
                 {
@@ -193,142 +193,6 @@
                   "name": "Manchester United",
                   "shortName": "MNU",
                   "mediumName": "Man Utd",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                },
-                {
-                  "id": 80,
-                  "type": "away",
-                  "name": "Brentford",
-                  "shortName": "BRE",
-                  "mediumName": "Brentford",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                }
-              ],
-              "league": {
-                "id": 1,
-                "name": "Premier League",
-                "country": {
-                  "id": 2,
-                  "name": "England",
-                  "isoCode": "ENG"
-                }
-              },
-              "result": []
-            },
-            "odds": {
-              "one": "2,33",
-              "x": "3,85",
-              "two": "3,00"
-            },
-            "favouriteOdds": {
-              "one": "41.98",
-              "x": "25.41",
-              "two": "32.61"
-            },
-            "startOdds": {
-              "one": "2,00",
-              "x": "3,95",
-              "two": "3,55"
-            },
-            "betMetrics": {
-              "eventTypeId": 1,
-              "eventType": "1X2",
-              "eventSubTypeId": 2,
-              "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
-              "values": [
-                {
-                  "outcome": "1",
-                  "odds": {
-                    "odds": "2,33",
-                    "favouriteOdds": "41,98",
-                    "startOdds": "2,00"
-                  },
-                  "distribution": {
-                    "distribution": "47",
-                    "refDistribution": "47"
-                  }
-                },
-                {
-                  "outcome": "X",
-                  "odds": {
-                    "odds": "3,85",
-                    "favouriteOdds": "25,41",
-                    "startOdds": "3,95"
-                  },
-                  "distribution": {
-                    "distribution": "25",
-                    "refDistribution": "25"
-                  }
-                },
-                {
-                  "outcome": "2",
-                  "odds": {
-                    "odds": "3,00",
-                    "favouriteOdds": "32,61",
-                    "startOdds": "3,55"
-                  },
-                  "distribution": {
-                    "distribution": "28",
-                    "refDistribution": "28"
-                  }
-                }
-              ]
-            },
-            "complementaryBetMetrics": [],
-            "outcomes": null,
-            "svenskaFolket": {
-              "one": "47",
-              "x": "25",
-              "two": "28",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "47",
-              "refX": "25",
-              "refTwo": "28",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
-            },
-            "tioTidningarsTips": null,
-            "providerIds": [
-              {
-                "provider": "BetRadar",
-                "type": "Normal",
-                "id": "72221426"
-              },
-              {
-                "provider": "Kambi",
-                "type": "Normal",
-                "id": "1028072673"
-              }
-            ]
-          },
-          {
-            "cancelled": false,
-            "eventComment": "",
-            "eventDescription": "Leeds - Coventry",
-            "extraInfo": null,
-            "eventNumber": 3,
-            "eventTypeId": 1,
-            "participantType": "Team",
-            "match": {
-              "matchId": 99035,
-              "matchStart": "2026-11-28T16:00:00+01:00",
-              "status": "Inte startat",
-              "statusId": 0,
-              "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:29+01:00",
-              "coverage": 0,
-              "participants": [
-                {
-                  "id": 82,
-                  "type": "home",
-                  "name": "Leeds",
-                  "shortName": "LU",
-                  "mediumName": "Leeds",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
@@ -356,18 +220,18 @@
               "result": []
             },
             "odds": {
-              "one": "1,49",
-              "x": "4,70",
-              "two": "7,00"
+              "one": "1,50",
+              "x": "5,10",
+              "two": "5,80"
             },
             "favouriteOdds": {
-              "one": "65.36",
-              "x": "20.72",
-              "two": "13.91"
+              "one": "64.40",
+              "x": "18.94",
+              "two": "16.66"
             },
             "startOdds": {
-              "one": "1,58",
-              "x": "4,25",
+              "one": "1,49",
+              "x": "5,10",
               "two": "6,00"
             },
             "betMetrics": {
@@ -375,43 +239,43 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
-                    "odds": "1,49",
-                    "favouriteOdds": "65,36",
-                    "startOdds": "1,58"
+                    "odds": "1,50",
+                    "favouriteOdds": "64,40",
+                    "startOdds": "1,49"
                   },
                   "distribution": {
-                    "distribution": "77",
-                    "refDistribution": "77"
+                    "distribution": "51",
+                    "refDistribution": "51"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "4,70",
-                    "favouriteOdds": "20,72",
-                    "startOdds": "4,25"
+                    "odds": "5,10",
+                    "favouriteOdds": "18,94",
+                    "startOdds": "5,10"
                   },
                   "distribution": {
-                    "distribution": "15",
-                    "refDistribution": "15"
+                    "distribution": "25",
+                    "refDistribution": "25"
                   }
                 },
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "7,00",
-                    "favouriteOdds": "13,91",
+                    "odds": "5,80",
+                    "favouriteOdds": "16,66",
                     "startOdds": "6,00"
                   },
                   "distribution": {
-                    "distribution": "8",
-                    "refDistribution": "8"
+                    "distribution": "24",
+                    "refDistribution": "24"
                   }
                 }
               ]
@@ -419,70 +283,206 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "77",
-              "x": "15",
-              "two": "8",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "77",
-              "refX": "15",
-              "refTwo": "8",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
+              "one": "51",
+              "x": "25",
+              "two": "24",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "51",
+              "refX": "25",
+              "refTwo": "24",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
               {
                 "provider": "BetRadar",
                 "type": "Normal",
-                "id": "72221424"
+                "id": "72221468"
               },
               {
                 "provider": "Kambi",
                 "type": "Normal",
-                "id": "1028072676"
+                "id": "1028072802"
               }
             ]
           },
           {
             "cancelled": false,
             "eventComment": "",
-            "eventDescription": "Birmingha - Bolton",
+            "eventDescription": "Aston V - Crystal P",
             "extraInfo": null,
-            "eventNumber": 4,
+            "eventNumber": 3,
             "eventTypeId": 1,
             "participantType": "Team",
             "match": {
-              "matchId": 99046,
-              "matchStart": "2026-11-28T16:00:00+01:00",
+              "matchId": 99666,
+              "matchStart": "2026-12-05T16:00:00+01:00",
               "status": "Inte startat",
               "statusId": 0,
               "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:35+01:00",
+              "statusTime": "2026-11-27T14:27:50+01:00",
               "coverage": 0,
               "participants": [
                 {
-                  "id": 93,
+                  "id": 84,
                   "type": "home",
-                  "name": "Birmingham",
-                  "shortName": "BIR",
-                  "mediumName": "Birmingha",
+                  "name": "Aston Villa",
+                  "shortName": "AST",
+                  "mediumName": "Aston V",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
                 },
                 {
-                  "id": 44,
+                  "id": 87,
                   "type": "away",
-                  "name": "Bolton",
-                  "shortName": "BOL",
-                  "mediumName": "Bolton",
+                  "name": "Crystal Palace",
+                  "shortName": "PAL",
+                  "mediumName": "Crystal P",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
                 }
               ],
               "league": {
-                "id": 6,
-                "name": "Championship",
+                "id": 1,
+                "name": "Premier League",
+                "country": {
+                  "id": 2,
+                  "name": "England",
+                  "isoCode": "ENG"
+                }
+              },
+              "result": []
+            },
+            "odds": {
+              "one": "1,66",
+              "x": "4,25",
+              "two": "5,20"
+            },
+            "favouriteOdds": {
+              "one": "58.49",
+              "x": "22.84",
+              "two": "18.67"
+            },
+            "startOdds": {
+              "one": "1,66",
+              "x": "4,25",
+              "two": "5,20"
+            },
+            "betMetrics": {
+              "eventTypeId": 1,
+              "eventType": "1X2",
+              "eventSubTypeId": 2,
+              "eventSubType": "Fulltid",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
+              "values": [
+                {
+                  "outcome": "1",
+                  "odds": {
+                    "odds": "1,66",
+                    "favouriteOdds": "58,49",
+                    "startOdds": "1,66"
+                  },
+                  "distribution": {
+                    "distribution": "49",
+                    "refDistribution": "49"
+                  }
+                },
+                {
+                  "outcome": "X",
+                  "odds": {
+                    "odds": "4,25",
+                    "favouriteOdds": "22,84",
+                    "startOdds": "4,25"
+                  },
+                  "distribution": {
+                    "distribution": "24",
+                    "refDistribution": "24"
+                  }
+                },
+                {
+                  "outcome": "2",
+                  "odds": {
+                    "odds": "5,20",
+                    "favouriteOdds": "18,67",
+                    "startOdds": "5,20"
+                  },
+                  "distribution": {
+                    "distribution": "27",
+                    "refDistribution": "27"
+                  }
+                }
+              ]
+            },
+            "complementaryBetMetrics": [],
+            "outcomes": null,
+            "svenskaFolket": {
+              "one": "49",
+              "x": "24",
+              "two": "27",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "49",
+              "refX": "24",
+              "refTwo": "27",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
+            },
+            "tioTidningarsTips": null,
+            "providerIds": [
+              {
+                "provider": "BetRadar",
+                "type": "Normal",
+                "id": "72221456"
+              },
+              {
+                "provider": "Kambi",
+                "type": "Normal",
+                "id": "1028072716"
+              }
+            ]
+          },
+          {
+            "cancelled": false,
+            "eventComment": "",
+            "eventDescription": "Leeds - Ipswich",
+            "extraInfo": null,
+            "eventNumber": 4,
+            "eventTypeId": 1,
+            "participantType": "Team",
+            "match": {
+              "matchId": 99663,
+              "matchStart": "2026-12-05T16:00:00+01:00",
+              "status": "Inte startat",
+              "statusId": 0,
+              "sportEventStatus": "NotStarted",
+              "statusTime": "2026-11-27T14:27:47+01:00",
+              "coverage": 0,
+              "participants": [
+                {
+                  "id": 82,
+                  "type": "home",
+                  "name": "Leeds",
+                  "shortName": "LU",
+                  "mediumName": "Leeds",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                },
+                {
+                  "id": 110,
+                  "type": "away",
+                  "name": "Ipswich",
+                  "shortName": "IPS",
+                  "mediumName": "Ipswich",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                }
+              ],
+              "league": {
+                "id": 1,
+                "name": "Premier League",
                 "country": {
                   "id": 2,
                   "name": "England",
@@ -493,61 +493,61 @@
             },
             "odds": {
               "one": "1,54",
-              "x": "4,50",
-              "two": "6,10"
+              "x": "4,40",
+              "two": "6,25"
             },
             "favouriteOdds": {
-              "one": "62.71",
-              "x": "21.46",
-              "two": "15.83"
+              "one": "62.64",
+              "x": "21.92",
+              "two": "15.43"
             },
             "startOdds": {
-              "one": "1,58",
-              "x": "4,35",
-              "two": "5,80"
+              "one": "1,54",
+              "x": "4,40",
+              "two": "6,25"
             },
             "betMetrics": {
               "eventTypeId": 1,
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
                     "odds": "1,54",
-                    "favouriteOdds": "62,71",
-                    "startOdds": "1,58"
+                    "favouriteOdds": "62,64",
+                    "startOdds": "1,54"
                   },
                   "distribution": {
-                    "distribution": "79",
-                    "refDistribution": "79"
+                    "distribution": "50",
+                    "refDistribution": "50"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "4,50",
-                    "favouriteOdds": "21,46",
-                    "startOdds": "4,35"
+                    "odds": "4,40",
+                    "favouriteOdds": "21,92",
+                    "startOdds": "4,40"
                   },
                   "distribution": {
-                    "distribution": "13",
-                    "refDistribution": "13"
+                    "distribution": "24",
+                    "refDistribution": "24"
                   }
                 },
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "6,10",
-                    "favouriteOdds": "15,83",
-                    "startOdds": "5,80"
+                    "odds": "6,25",
+                    "favouriteOdds": "15,43",
+                    "startOdds": "6,25"
                   },
                   "distribution": {
-                    "distribution": "8",
-                    "refDistribution": "8"
+                    "distribution": "26",
+                    "refDistribution": "26"
                   }
                 }
               ]
@@ -555,70 +555,70 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "79",
-              "x": "13",
-              "two": "8",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "79",
-              "refX": "13",
-              "refTwo": "8",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
+              "one": "50",
+              "x": "24",
+              "two": "26",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "50",
+              "refX": "24",
+              "refTwo": "26",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
               {
                 "provider": "BetRadar",
                 "type": "Normal",
-                "id": "72340080"
+                "id": "72221466"
               },
               {
                 "provider": "Kambi",
                 "type": "Normal",
-                "id": "1028142929"
+                "id": "1028072736"
               }
             ]
           },
           {
             "cancelled": false,
             "eventComment": "",
-            "eventDescription": "Derby - Watford",
+            "eventDescription": "Nottingha - Brighton",
             "extraInfo": null,
             "eventNumber": 5,
             "eventTypeId": 1,
             "participantType": "Team",
             "match": {
-              "matchId": 99048,
-              "matchStart": "2026-11-28T16:00:00+01:00",
+              "matchId": 99664,
+              "matchStart": "2026-12-05T18:30:00+01:00",
               "status": "Inte startat",
               "statusId": 0,
               "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:36+01:00",
+              "statusTime": "2026-11-27T14:27:48+01:00",
               "coverage": 0,
               "participants": [
                 {
-                  "id": 97,
+                  "id": 69,
                   "type": "home",
-                  "name": "Derby",
-                  "shortName": "DER",
-                  "mediumName": "Derby",
+                  "name": "Nottingham",
+                  "shortName": "NOF",
+                  "mediumName": "Nottingha",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
                 },
                 {
-                  "id": 79,
+                  "id": 5,
                   "type": "away",
-                  "name": "Watford",
-                  "shortName": "WAT",
-                  "mediumName": "Watford",
+                  "name": "Brighton",
+                  "shortName": "BHA",
+                  "mediumName": "Brighton",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
                 }
               ],
               "league": {
-                "id": 6,
-                "name": "Championship",
+                "id": 1,
+                "name": "Premier League",
                 "country": {
                   "id": 2,
                   "name": "England",
@@ -628,46 +628,46 @@
               "result": []
             },
             "odds": {
-              "one": "2,28",
-              "x": "3,55",
-              "two": "3,25"
+              "one": "2,85",
+              "x": "3,65",
+              "two": "2,45"
             },
             "favouriteOdds": {
-              "one": "42.67",
-              "x": "27.40",
-              "two": "29.93"
+              "one": "33.97",
+              "x": "26.52",
+              "two": "39.51"
             },
             "startOdds": {
-              "one": "2,30",
-              "x": "3,55",
-              "two": "3,15"
+              "one": "2,85",
+              "x": "3,65",
+              "two": "2,45"
             },
             "betMetrics": {
               "eventTypeId": 1,
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
-                    "odds": "2,28",
-                    "favouriteOdds": "42,67",
-                    "startOdds": "2,30"
+                    "odds": "2,85",
+                    "favouriteOdds": "33,97",
+                    "startOdds": "2,85"
                   },
                   "distribution": {
-                    "distribution": "41",
-                    "refDistribution": "41"
+                    "distribution": "42",
+                    "refDistribution": "42"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "3,55",
-                    "favouriteOdds": "27,40",
-                    "startOdds": "3,55"
+                    "odds": "3,65",
+                    "favouriteOdds": "26,52",
+                    "startOdds": "3,65"
                   },
                   "distribution": {
                     "distribution": "28",
@@ -677,13 +677,13 @@
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "3,25",
-                    "favouriteOdds": "29,93",
-                    "startOdds": "3,15"
+                    "odds": "2,45",
+                    "favouriteOdds": "39,51",
+                    "startOdds": "2,45"
                   },
                   "distribution": {
-                    "distribution": "31",
-                    "refDistribution": "31"
+                    "distribution": "30",
+                    "refDistribution": "30"
                   }
                 }
               ]
@@ -691,70 +691,70 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "41",
+              "one": "42",
               "x": "28",
-              "two": "31",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "41",
+              "two": "30",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "42",
               "refX": "28",
-              "refTwo": "31",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
+              "refTwo": "30",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
               {
                 "provider": "BetRadar",
                 "type": "Normal",
-                "id": "72340084"
+                "id": "72221472"
               },
               {
                 "provider": "Kambi",
                 "type": "Normal",
-                "id": "1028142933"
+                "id": "1028072815"
               }
             ]
           },
           {
             "cancelled": false,
             "eventComment": "",
-            "eventDescription": "Millwall - Burnley",
+            "eventDescription": "Bournemou - Hull",
             "extraInfo": null,
             "eventNumber": 6,
             "eventTypeId": 1,
             "participantType": "Team",
             "match": {
-              "matchId": 99059,
-              "matchStart": "2026-11-28T16:00:00+01:00",
+              "matchId": 99665,
+              "matchStart": "2026-12-05T16:00:00+01:00",
               "status": "Inte startat",
               "statusId": 0,
               "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:44+01:00",
+              "statusTime": "2026-11-27T14:27:50+01:00",
               "coverage": 0,
               "participants": [
                 {
-                  "id": 33,
+                  "id": 64,
                   "type": "home",
-                  "name": "Millwall",
-                  "shortName": "MIL",
-                  "mediumName": "Millwall",
+                  "name": "Bournemouth",
+                  "shortName": "BRN",
+                  "mediumName": "Bournemou",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
                 },
                 {
-                  "id": 1,
+                  "id": 92,
                   "type": "away",
-                  "name": "Burnley",
-                  "shortName": "BUR",
-                  "mediumName": "Burnley",
+                  "name": "Hull",
+                  "shortName": "HUL",
+                  "mediumName": "Hull",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
                 }
               ],
               "league": {
-                "id": 6,
-                "name": "Championship",
+                "id": 1,
+                "name": "Premier League",
                 "country": {
                   "id": 2,
                   "name": "England",
@@ -764,62 +764,62 @@
               "result": []
             },
             "odds": {
-              "one": "2,16",
-              "x": "3,65",
-              "two": "3,40"
+              "one": "1,40",
+              "x": "5,10",
+              "two": "8,00"
             },
             "favouriteOdds": {
-              "one": "44.90",
-              "x": "26.57",
-              "two": "28.53"
+              "one": "68.99",
+              "x": "18.94",
+              "two": "12.07"
             },
             "startOdds": {
-              "one": "2,16",
-              "x": "3,60",
-              "two": "3,40"
+              "one": "1,40",
+              "x": "5,10",
+              "two": "8,00"
             },
             "betMetrics": {
               "eventTypeId": 1,
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
-                    "odds": "2,16",
-                    "favouriteOdds": "44,90",
-                    "startOdds": "2,16"
+                    "odds": "1,40",
+                    "favouriteOdds": "68,99",
+                    "startOdds": "1,40"
                   },
                   "distribution": {
-                    "distribution": "52",
-                    "refDistribution": "52"
+                    "distribution": "48",
+                    "refDistribution": "48"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "3,65",
-                    "favouriteOdds": "26,57",
-                    "startOdds": "3,60"
+                    "odds": "5,10",
+                    "favouriteOdds": "18,94",
+                    "startOdds": "5,10"
                   },
                   "distribution": {
-                    "distribution": "29",
-                    "refDistribution": "29"
+                    "distribution": "24",
+                    "refDistribution": "24"
                   }
                 },
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "3,40",
-                    "favouriteOdds": "28,53",
-                    "startOdds": "3,40"
+                    "odds": "8,00",
+                    "favouriteOdds": "12,07",
+                    "startOdds": "8,00"
                   },
                   "distribution": {
-                    "distribution": "19",
-                    "refDistribution": "19"
+                    "distribution": "28",
+                    "refDistribution": "28"
                   }
                 }
               ]
@@ -827,62 +827,62 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "52",
-              "x": "29",
-              "two": "19",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "52",
-              "refX": "29",
-              "refTwo": "19",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
+              "one": "48",
+              "x": "24",
+              "two": "28",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "48",
+              "refX": "24",
+              "refTwo": "28",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
               {
                 "provider": "BetRadar",
                 "type": "Normal",
-                "id": "72340088"
+                "id": "72221458"
               },
               {
                 "provider": "Kambi",
                 "type": "Normal",
-                "id": "1028142936"
+                "id": "1028072726"
               }
             ]
           },
           {
             "cancelled": false,
             "eventComment": "",
-            "eventDescription": "West Brom - Bristol C",
+            "eventDescription": "Cardiff - Lincoln",
             "extraInfo": null,
             "eventNumber": 7,
             "eventTypeId": 1,
             "participantType": "Team",
             "match": {
-              "matchId": 99040,
-              "matchStart": "2026-11-28T16:00:00+01:00",
+              "matchId": 99671,
+              "matchStart": "2026-12-05T16:00:00+01:00",
               "status": "Inte startat",
               "statusId": 0,
               "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:32+01:00",
+              "statusTime": "2026-11-27T14:28:57+01:00",
               "coverage": 0,
               "participants": [
                 {
-                  "id": 63,
+                  "id": 90,
                   "type": "home",
-                  "name": "West Bromwich",
-                  "shortName": "WBA",
-                  "mediumName": "West Brom",
+                  "name": "Cardiff",
+                  "shortName": "CAR",
+                  "mediumName": "Cardiff",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
                 },
                 {
-                  "id": 96,
+                  "id": 104,
                   "type": "away",
-                  "name": "Bristol City",
-                  "shortName": "BRC",
-                  "mediumName": "Bristol C",
+                  "name": "Lincoln",
+                  "shortName": "LIC",
+                  "mediumName": "Lincoln",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
@@ -901,453 +901,45 @@
             },
             "odds": {
               "one": "1,76",
-              "x": "3,85",
-              "two": "4,90"
+              "x": "4,10",
+              "two": "4,50"
             },
             "favouriteOdds": {
-              "one": "55.06",
-              "x": "25.17",
-              "two": "19.78"
+              "one": "54.93",
+              "x": "23.58",
+              "two": "21.49"
             },
             "startOdds": {
-              "one": "1,94",
-              "x": "3,70",
-              "two": "4,10"
+              "one": "1,76",
+              "x": "4,10",
+              "two": "4,50"
             },
             "betMetrics": {
               "eventTypeId": 1,
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
                     "odds": "1,76",
-                    "favouriteOdds": "55,06",
-                    "startOdds": "1,94"
+                    "favouriteOdds": "54,93",
+                    "startOdds": "1,76"
                   },
                   "distribution": {
-                    "distribution": "72",
-                    "refDistribution": "72"
+                    "distribution": "45",
+                    "refDistribution": "45"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "3,85",
-                    "favouriteOdds": "25,17",
-                    "startOdds": "3,70"
-                  },
-                  "distribution": {
-                    "distribution": "16",
-                    "refDistribution": "16"
-                  }
-                },
-                {
-                  "outcome": "2",
-                  "odds": {
-                    "odds": "4,90",
-                    "favouriteOdds": "19,78",
+                    "odds": "4,10",
+                    "favouriteOdds": "23,58",
                     "startOdds": "4,10"
-                  },
-                  "distribution": {
-                    "distribution": "12",
-                    "refDistribution": "12"
-                  }
-                }
-              ]
-            },
-            "complementaryBetMetrics": [],
-            "outcomes": null,
-            "svenskaFolket": {
-              "one": "72",
-              "x": "16",
-              "two": "12",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "72",
-              "refX": "16",
-              "refTwo": "12",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
-            },
-            "tioTidningarsTips": null,
-            "providerIds": [
-              {
-                "provider": "BetRadar",
-                "type": "Normal",
-                "id": "72340098"
-              },
-              {
-                "provider": "Kambi",
-                "type": "Normal",
-                "id": "1028143028"
-              }
-            ]
-          },
-          {
-            "cancelled": false,
-            "eventComment": "",
-            "eventDescription": "QPR - Sheff U",
-            "extraInfo": null,
-            "eventNumber": 8,
-            "eventTypeId": 1,
-            "participantType": "Team",
-            "match": {
-              "matchId": 99047,
-              "matchStart": "2026-11-28T16:00:00+01:00",
-              "status": "Inte startat",
-              "statusId": 0,
-              "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:35+01:00",
-              "coverage": 0,
-              "participants": [
-                {
-                  "id": 40,
-                  "type": "home",
-                  "name": "Queens Park Rangers",
-                  "shortName": "QPR",
-                  "mediumName": "QPR",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                },
-                {
-                  "id": 39,
-                  "type": "away",
-                  "name": "Sheffield U",
-                  "shortName": "SHU",
-                  "mediumName": "Sheff U",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                }
-              ],
-              "league": {
-                "id": 6,
-                "name": "Championship",
-                "country": {
-                  "id": 2,
-                  "name": "England",
-                  "isoCode": "ENG"
-                }
-              },
-              "result": []
-            },
-            "odds": {
-              "one": "2,08",
-              "x": "3,70",
-              "two": "3,55"
-            },
-            "favouriteOdds": {
-              "one": "46.55",
-              "x": "26.17",
-              "two": "27.28"
-            },
-            "startOdds": {
-              "one": "2,12",
-              "x": "3,75",
-              "two": "3,35"
-            },
-            "betMetrics": {
-              "eventTypeId": 1,
-              "eventType": "1X2",
-              "eventSubTypeId": 2,
-              "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
-              "values": [
-                {
-                  "outcome": "1",
-                  "odds": {
-                    "odds": "2,08",
-                    "favouriteOdds": "46,55",
-                    "startOdds": "2,12"
-                  },
-                  "distribution": {
-                    "distribution": "44",
-                    "refDistribution": "44"
-                  }
-                },
-                {
-                  "outcome": "X",
-                  "odds": {
-                    "odds": "3,70",
-                    "favouriteOdds": "26,17",
-                    "startOdds": "3,75"
-                  },
-                  "distribution": {
-                    "distribution": "31",
-                    "refDistribution": "31"
-                  }
-                },
-                {
-                  "outcome": "2",
-                  "odds": {
-                    "odds": "3,55",
-                    "favouriteOdds": "27,28",
-                    "startOdds": "3,35"
-                  },
-                  "distribution": {
-                    "distribution": "25",
-                    "refDistribution": "25"
-                  }
-                }
-              ]
-            },
-            "complementaryBetMetrics": [],
-            "outcomes": null,
-            "svenskaFolket": {
-              "one": "44",
-              "x": "31",
-              "two": "25",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "44",
-              "refX": "31",
-              "refTwo": "25",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
-            },
-            "tioTidningarsTips": null,
-            "providerIds": [
-              {
-                "provider": "BetRadar",
-                "type": "Normal",
-                "id": "72340092"
-              },
-              {
-                "provider": "Kambi",
-                "type": "Normal",
-                "id": "1028143026"
-              }
-            ]
-          },
-          {
-            "cancelled": false,
-            "eventComment": "",
-            "eventDescription": "West Ham - Stoke",
-            "extraInfo": null,
-            "eventNumber": 9,
-            "eventTypeId": 1,
-            "participantType": "Team",
-            "match": {
-              "matchId": 99041,
-              "matchStart": "2026-11-28T16:00:00+01:00",
-              "status": "Inte startat",
-              "statusId": 0,
-              "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:33+01:00",
-              "coverage": 0,
-              "participants": [
-                {
-                  "id": 52,
-                  "type": "home",
-                  "name": "West Ham",
-                  "shortName": "WHU",
-                  "mediumName": "West Ham",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                },
-                {
-                  "id": 32,
-                  "type": "away",
-                  "name": "Stoke",
-                  "shortName": "STO",
-                  "mediumName": "Stoke",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                }
-              ],
-              "league": {
-                "id": 6,
-                "name": "Championship",
-                "country": {
-                  "id": 2,
-                  "name": "England",
-                  "isoCode": "ENG"
-                }
-              },
-              "result": []
-            },
-            "odds": {
-              "one": "1,78",
-              "x": "3,95",
-              "two": "4,60"
-            },
-            "favouriteOdds": {
-              "one": "54.42",
-              "x": "24.52",
-              "two": "21.06"
-            },
-            "startOdds": {
-              "one": "1,47",
-              "x": "4,80",
-              "two": "7,00"
-            },
-            "betMetrics": {
-              "eventTypeId": 1,
-              "eventType": "1X2",
-              "eventSubTypeId": 2,
-              "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
-              "values": [
-                {
-                  "outcome": "1",
-                  "odds": {
-                    "odds": "1,78",
-                    "favouriteOdds": "54,42",
-                    "startOdds": "1,47"
-                  },
-                  "distribution": {
-                    "distribution": "53",
-                    "refDistribution": "53"
-                  }
-                },
-                {
-                  "outcome": "X",
-                  "odds": {
-                    "odds": "3,95",
-                    "favouriteOdds": "24,52",
-                    "startOdds": "4,80"
-                  },
-                  "distribution": {
-                    "distribution": "22",
-                    "refDistribution": "22"
-                  }
-                },
-                {
-                  "outcome": "2",
-                  "odds": {
-                    "odds": "4,60",
-                    "favouriteOdds": "21,06",
-                    "startOdds": "7,00"
-                  },
-                  "distribution": {
-                    "distribution": "25",
-                    "refDistribution": "25"
-                  }
-                }
-              ]
-            },
-            "complementaryBetMetrics": [],
-            "outcomes": null,
-            "svenskaFolket": {
-              "one": "53",
-              "x": "22",
-              "two": "25",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "53",
-              "refX": "22",
-              "refTwo": "25",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
-            },
-            "tioTidningarsTips": null,
-            "providerIds": [
-              {
-                "provider": "BetRadar",
-                "type": "Normal",
-                "id": "72340100"
-              },
-              {
-                "provider": "Kambi",
-                "type": "Normal",
-                "id": "1028142903"
-              }
-            ]
-          },
-          {
-            "cancelled": false,
-            "eventComment": "",
-            "eventDescription": "Wrexham - Portsmout",
-            "extraInfo": null,
-            "eventNumber": 10,
-            "eventTypeId": 1,
-            "participantType": "Team",
-            "match": {
-              "matchId": 99049,
-              "matchStart": "2026-11-28T16:00:00+01:00",
-              "status": "Inte startat",
-              "statusId": 0,
-              "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:38+01:00",
-              "coverage": 0,
-              "participants": [
-                {
-                  "id": 1554,
-                  "type": "home",
-                  "name": "Wrexham",
-                  "shortName": "WRE",
-                  "mediumName": "Wrexham",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                },
-                {
-                  "id": 45,
-                  "type": "away",
-                  "name": "Portsmouth",
-                  "shortName": "POR",
-                  "mediumName": "Portsmout",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                }
-              ],
-              "league": {
-                "id": 6,
-                "name": "Championship",
-                "country": {
-                  "id": 2,
-                  "name": "England",
-                  "isoCode": "ENG"
-                }
-              },
-              "result": []
-            },
-            "odds": {
-              "one": "2,20",
-              "x": "3,40",
-              "two": "3,55"
-            },
-            "favouriteOdds": {
-              "one": "44.12",
-              "x": "28.55",
-              "two": "27.34"
-            },
-            "startOdds": {
-              "one": "2,17",
-              "x": "3,40",
-              "two": "3,60"
-            },
-            "betMetrics": {
-              "eventTypeId": 1,
-              "eventType": "1X2",
-              "eventSubTypeId": 2,
-              "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
-              "values": [
-                {
-                  "outcome": "1",
-                  "odds": {
-                    "odds": "2,20",
-                    "favouriteOdds": "44,12",
-                    "startOdds": "2,17"
-                  },
-                  "distribution": {
-                    "distribution": "58",
-                    "refDistribution": "58"
-                  }
-                },
-                {
-                  "outcome": "X",
-                  "odds": {
-                    "odds": "3,40",
-                    "favouriteOdds": "28,55",
-                    "startOdds": "3,40"
                   },
                   "distribution": {
                     "distribution": "26",
@@ -1357,13 +949,13 @@
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "3,55",
-                    "favouriteOdds": "27,34",
-                    "startOdds": "3,60"
+                    "odds": "4,50",
+                    "favouriteOdds": "21,49",
+                    "startOdds": "4,50"
                   },
                   "distribution": {
-                    "distribution": "16",
-                    "refDistribution": "16"
+                    "distribution": "29",
+                    "refDistribution": "29"
                   }
                 }
               ]
@@ -1371,52 +963,732 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "58",
+              "one": "45",
               "x": "26",
-              "two": "16",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "58",
+              "two": "29",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "45",
               "refX": "26",
-              "refTwo": "16",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
+              "refTwo": "29",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
               {
                 "provider": "BetRadar",
                 "type": "Normal",
-                "id": "72340102"
+                "id": "72340110"
               },
               {
                 "provider": "Kambi",
                 "type": "Normal",
-                "id": "1028142899"
+                "id": "1028142833"
               }
             ]
           },
           {
             "cancelled": false,
             "eventComment": "",
-            "eventDescription": "Luton - Oxford",
+            "eventDescription": "Charlton - Birmingha",
+            "extraInfo": null,
+            "eventNumber": 8,
+            "eventTypeId": 1,
+            "participantType": "Team",
+            "match": {
+              "matchId": 99673,
+              "matchStart": "2026-12-05T16:00:00+01:00",
+              "status": "Inte startat",
+              "statusId": 0,
+              "sportEventStatus": "NotStarted",
+              "statusTime": "2026-11-27T14:28:59+01:00",
+              "coverage": 0,
+              "participants": [
+                {
+                  "id": 103,
+                  "type": "home",
+                  "name": "Charlton",
+                  "shortName": "CHA",
+                  "mediumName": "Charlton",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                },
+                {
+                  "id": 93,
+                  "type": "away",
+                  "name": "Birmingham",
+                  "shortName": "BIR",
+                  "mediumName": "Birmingha",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                }
+              ],
+              "league": {
+                "id": 6,
+                "name": "Championship",
+                "country": {
+                  "id": 2,
+                  "name": "England",
+                  "isoCode": "ENG"
+                }
+              },
+              "result": []
+            },
+            "odds": {
+              "one": "4,10",
+              "x": "3,60",
+              "two": "1,96"
+            },
+            "favouriteOdds": {
+              "one": "23.64",
+              "x": "26.92",
+              "two": "49.44"
+            },
+            "startOdds": {
+              "one": "4,10",
+              "x": "3,60",
+              "two": "1,96"
+            },
+            "betMetrics": {
+              "eventTypeId": 1,
+              "eventType": "1X2",
+              "eventSubTypeId": 2,
+              "eventSubType": "Fulltid",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
+              "values": [
+                {
+                  "outcome": "1",
+                  "odds": {
+                    "odds": "4,10",
+                    "favouriteOdds": "23,64",
+                    "startOdds": "4,10"
+                  },
+                  "distribution": {
+                    "distribution": "42",
+                    "refDistribution": "42"
+                  }
+                },
+                {
+                  "outcome": "X",
+                  "odds": {
+                    "odds": "3,60",
+                    "favouriteOdds": "26,92",
+                    "startOdds": "3,60"
+                  },
+                  "distribution": {
+                    "distribution": "27",
+                    "refDistribution": "27"
+                  }
+                },
+                {
+                  "outcome": "2",
+                  "odds": {
+                    "odds": "1,96",
+                    "favouriteOdds": "49,44",
+                    "startOdds": "1,96"
+                  },
+                  "distribution": {
+                    "distribution": "31",
+                    "refDistribution": "31"
+                  }
+                }
+              ]
+            },
+            "complementaryBetMetrics": [],
+            "outcomes": null,
+            "svenskaFolket": {
+              "one": "42",
+              "x": "27",
+              "two": "31",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "42",
+              "refX": "27",
+              "refTwo": "31",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
+            },
+            "tioTidningarsTips": null,
+            "providerIds": [
+              {
+                "provider": "BetRadar",
+                "type": "Normal",
+                "id": "72340112"
+              },
+              {
+                "provider": "Kambi",
+                "type": "Normal",
+                "id": "1028142818"
+              }
+            ]
+          },
+          {
+            "cancelled": false,
+            "eventComment": "",
+            "eventDescription": "Norwich - Wrexham",
+            "extraInfo": null,
+            "eventNumber": 9,
+            "eventTypeId": 1,
+            "participantType": "Team",
+            "match": {
+              "matchId": 99672,
+              "matchStart": "2026-12-05T16:00:00+01:00",
+              "status": "Inte startat",
+              "statusId": 0,
+              "sportEventStatus": "NotStarted",
+              "statusTime": "2026-11-27T14:28:58+01:00",
+              "coverage": 0,
+              "participants": [
+                {
+                  "id": 6,
+                  "type": "home",
+                  "name": "Norwich",
+                  "shortName": "NOR",
+                  "mediumName": "Norwich",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                },
+                {
+                  "id": 1554,
+                  "type": "away",
+                  "name": "Wrexham",
+                  "shortName": "WRE",
+                  "mediumName": "Wrexham",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                }
+              ],
+              "league": {
+                "id": 6,
+                "name": "Championship",
+                "country": {
+                  "id": 2,
+                  "name": "England",
+                  "isoCode": "ENG"
+                }
+              },
+              "result": []
+            },
+            "odds": {
+              "one": "1,88",
+              "x": "3,85",
+              "two": "4,20"
+            },
+            "favouriteOdds": {
+              "one": "51.65",
+              "x": "25.22",
+              "two": "23.12"
+            },
+            "startOdds": {
+              "one": "1,88",
+              "x": "3,85",
+              "two": "4,20"
+            },
+            "betMetrics": {
+              "eventTypeId": 1,
+              "eventType": "1X2",
+              "eventSubTypeId": 2,
+              "eventSubType": "Fulltid",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
+              "values": [
+                {
+                  "outcome": "1",
+                  "odds": {
+                    "odds": "1,88",
+                    "favouriteOdds": "51,65",
+                    "startOdds": "1,88"
+                  },
+                  "distribution": {
+                    "distribution": "46",
+                    "refDistribution": "46"
+                  }
+                },
+                {
+                  "outcome": "X",
+                  "odds": {
+                    "odds": "3,85",
+                    "favouriteOdds": "25,22",
+                    "startOdds": "3,85"
+                  },
+                  "distribution": {
+                    "distribution": "26",
+                    "refDistribution": "26"
+                  }
+                },
+                {
+                  "outcome": "2",
+                  "odds": {
+                    "odds": "4,20",
+                    "favouriteOdds": "23,12",
+                    "startOdds": "4,20"
+                  },
+                  "distribution": {
+                    "distribution": "28",
+                    "refDistribution": "28"
+                  }
+                }
+              ]
+            },
+            "complementaryBetMetrics": [],
+            "outcomes": null,
+            "svenskaFolket": {
+              "one": "46",
+              "x": "26",
+              "two": "28",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "46",
+              "refX": "26",
+              "refTwo": "28",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
+            },
+            "tioTidningarsTips": null,
+            "providerIds": [
+              {
+                "provider": "BetRadar",
+                "type": "Normal",
+                "id": "72340116"
+              },
+              {
+                "provider": "Kambi",
+                "type": "Normal",
+                "id": "1028142865"
+              }
+            ]
+          },
+          {
+            "cancelled": false,
+            "eventComment": "",
+            "eventDescription": "Portsmout - West Brom",
+            "extraInfo": null,
+            "eventNumber": 10,
+            "eventTypeId": 1,
+            "participantType": "Team",
+            "match": {
+              "matchId": 99675,
+              "matchStart": "2026-12-05T16:00:00+01:00",
+              "status": "Inte startat",
+              "statusId": 0,
+              "sportEventStatus": "NotStarted",
+              "statusTime": "2026-11-27T14:29:01+01:00",
+              "coverage": 0,
+              "participants": [
+                {
+                  "id": 45,
+                  "type": "home",
+                  "name": "Portsmouth",
+                  "shortName": "POR",
+                  "mediumName": "Portsmout",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                },
+                {
+                  "id": 63,
+                  "type": "away",
+                  "name": "West Bromwich",
+                  "shortName": "WBA",
+                  "mediumName": "West Brom",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                }
+              ],
+              "league": {
+                "id": 6,
+                "name": "Championship",
+                "country": {
+                  "id": 2,
+                  "name": "England",
+                  "isoCode": "ENG"
+                }
+              },
+              "result": []
+            },
+            "odds": {
+              "one": "3,15",
+              "x": "3,40",
+              "two": "2,38"
+            },
+            "favouriteOdds": {
+              "one": "30.77",
+              "x": "28.51",
+              "two": "40.72"
+            },
+            "startOdds": {
+              "one": "3,15",
+              "x": "3,40",
+              "two": "2,38"
+            },
+            "betMetrics": {
+              "eventTypeId": 1,
+              "eventType": "1X2",
+              "eventSubTypeId": 2,
+              "eventSubType": "Fulltid",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
+              "values": [
+                {
+                  "outcome": "1",
+                  "odds": {
+                    "odds": "3,15",
+                    "favouriteOdds": "30,77",
+                    "startOdds": "3,15"
+                  },
+                  "distribution": {
+                    "distribution": "43",
+                    "refDistribution": "43"
+                  }
+                },
+                {
+                  "outcome": "X",
+                  "odds": {
+                    "odds": "3,40",
+                    "favouriteOdds": "28,51",
+                    "startOdds": "3,40"
+                  },
+                  "distribution": {
+                    "distribution": "27",
+                    "refDistribution": "27"
+                  }
+                },
+                {
+                  "outcome": "2",
+                  "odds": {
+                    "odds": "2,38",
+                    "favouriteOdds": "40,72",
+                    "startOdds": "2,38"
+                  },
+                  "distribution": {
+                    "distribution": "30",
+                    "refDistribution": "30"
+                  }
+                }
+              ]
+            },
+            "complementaryBetMetrics": [],
+            "outcomes": null,
+            "svenskaFolket": {
+              "one": "43",
+              "x": "27",
+              "two": "30",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "43",
+              "refX": "27",
+              "refTwo": "30",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
+            },
+            "tioTidningarsTips": null,
+            "providerIds": [
+              {
+                "provider": "BetRadar",
+                "type": "Normal",
+                "id": "72340118"
+              },
+              {
+                "provider": "Kambi",
+                "type": "Normal",
+                "id": "1028142870"
+              }
+            ]
+          },
+          {
+            "cancelled": false,
+            "eventComment": "",
+            "eventDescription": "Stoke - QPR",
             "extraInfo": null,
             "eventNumber": 11,
             "eventTypeId": 1,
             "participantType": "Team",
             "match": {
-              "matchId": 99042,
-              "matchStart": "2026-11-28T16:00:00+01:00",
+              "matchId": 99670,
+              "matchStart": "2026-12-05T16:00:00+01:00",
               "status": "Inte startat",
               "statusId": 0,
               "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:33+01:00",
+              "statusTime": "2026-11-27T14:28:56+01:00",
               "coverage": 0,
               "participants": [
                 {
-                  "id": 36,
+                  "id": 32,
                   "type": "home",
-                  "name": "Luton",
-                  "shortName": "LUT",
-                  "mediumName": "Luton",
+                  "name": "Stoke",
+                  "shortName": "STO",
+                  "mediumName": "Stoke",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                },
+                {
+                  "id": 40,
+                  "type": "away",
+                  "name": "Queens Park Rangers",
+                  "shortName": "QPR",
+                  "mediumName": "QPR",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                }
+              ],
+              "league": {
+                "id": 6,
+                "name": "Championship",
+                "country": {
+                  "id": 2,
+                  "name": "England",
+                  "isoCode": "ENG"
+                }
+              },
+              "result": []
+            },
+            "odds": {
+              "one": "2,55",
+              "x": "3,50",
+              "two": "2,80"
+            },
+            "favouriteOdds": {
+              "one": "37.89",
+              "x": "27.60",
+              "two": "34.51"
+            },
+            "startOdds": {
+              "one": "2,55",
+              "x": "3,50",
+              "two": "2,80"
+            },
+            "betMetrics": {
+              "eventTypeId": 1,
+              "eventType": "1X2",
+              "eventSubTypeId": 2,
+              "eventSubType": "Fulltid",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
+              "values": [
+                {
+                  "outcome": "1",
+                  "odds": {
+                    "odds": "2,55",
+                    "favouriteOdds": "37,89",
+                    "startOdds": "2,55"
+                  },
+                  "distribution": {
+                    "distribution": "46",
+                    "refDistribution": "46"
+                  }
+                },
+                {
+                  "outcome": "X",
+                  "odds": {
+                    "odds": "3,50",
+                    "favouriteOdds": "27,60",
+                    "startOdds": "3,50"
+                  },
+                  "distribution": {
+                    "distribution": "26",
+                    "refDistribution": "26"
+                  }
+                },
+                {
+                  "outcome": "2",
+                  "odds": {
+                    "odds": "2,80",
+                    "favouriteOdds": "34,51",
+                    "startOdds": "2,80"
+                  },
+                  "distribution": {
+                    "distribution": "28",
+                    "refDistribution": "28"
+                  }
+                }
+              ]
+            },
+            "complementaryBetMetrics": [],
+            "outcomes": null,
+            "svenskaFolket": {
+              "one": "46",
+              "x": "26",
+              "two": "28",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "46",
+              "refX": "26",
+              "refTwo": "28",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
+            },
+            "tioTidningarsTips": null,
+            "providerIds": [
+              {
+                "provider": "BetRadar",
+                "type": "Normal",
+                "id": "72340122"
+              },
+              {
+                "provider": "Kambi",
+                "type": "Normal",
+                "id": "1028142864"
+              }
+            ]
+          },
+          {
+            "cancelled": false,
+            "eventComment": "",
+            "eventDescription": "Wolves - Southampt",
+            "extraInfo": null,
+            "eventNumber": 12,
+            "eventTypeId": 1,
+            "participantType": "Team",
+            "match": {
+              "matchId": 99674,
+              "matchStart": "2026-12-05T16:00:00+01:00",
+              "status": "Inte startat",
+              "statusId": 0,
+              "sportEventStatus": "NotStarted",
+              "statusTime": "2026-11-27T14:29:00+01:00",
+              "coverage": 0,
+              "participants": [
+                {
+                  "id": 89,
+                  "type": "home",
+                  "name": "Wolverhampton",
+                  "shortName": "WOL",
+                  "mediumName": "Wolves",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                },
+                {
+                  "id": 81,
+                  "type": "away",
+                  "name": "Southampton",
+                  "shortName": "SOU",
+                  "mediumName": "Southampt",
+                  "countryId": 2,
+                  "countryName": "England",
+                  "isoCode": "ENG"
+                }
+              ],
+              "league": {
+                "id": 6,
+                "name": "Championship",
+                "country": {
+                  "id": 2,
+                  "name": "England",
+                  "isoCode": "ENG"
+                }
+              },
+              "result": []
+            },
+            "odds": {
+              "one": "1,82",
+              "x": "4,00",
+              "two": "4,30"
+            },
+            "favouriteOdds": {
+              "one": "53.24",
+              "x": "24.22",
+              "two": "22.53"
+            },
+            "startOdds": {
+              "one": "1,82",
+              "x": "4,00",
+              "two": "4,30"
+            },
+            "betMetrics": {
+              "eventTypeId": 1,
+              "eventType": "1X2",
+              "eventSubTypeId": 2,
+              "eventSubType": "Fulltid",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
+              "values": [
+                {
+                  "outcome": "1",
+                  "odds": {
+                    "odds": "1,82",
+                    "favouriteOdds": "53,24",
+                    "startOdds": "1,82"
+                  },
+                  "distribution": {
+                    "distribution": "46",
+                    "refDistribution": "46"
+                  }
+                },
+                {
+                  "outcome": "X",
+                  "odds": {
+                    "odds": "4,00",
+                    "favouriteOdds": "24,22",
+                    "startOdds": "4,00"
+                  },
+                  "distribution": {
+                    "distribution": "26",
+                    "refDistribution": "26"
+                  }
+                },
+                {
+                  "outcome": "2",
+                  "odds": {
+                    "odds": "4,30",
+                    "favouriteOdds": "22,53",
+                    "startOdds": "4,30"
+                  },
+                  "distribution": {
+                    "distribution": "28",
+                    "refDistribution": "28"
+                  }
+                }
+              ]
+            },
+            "complementaryBetMetrics": [],
+            "outcomes": null,
+            "svenskaFolket": {
+              "one": "46",
+              "x": "26",
+              "two": "28",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "46",
+              "refX": "26",
+              "refTwo": "28",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
+            },
+            "tioTidningarsTips": null,
+            "providerIds": [
+              {
+                "provider": "BetRadar",
+                "type": "Normal",
+                "id": "72340126"
+              },
+              {
+                "provider": "Kambi",
+                "type": "Normal",
+                "id": "1028142888"
+              }
+            ]
+          },
+          {
+            "cancelled": false,
+            "eventComment": "",
+            "eventDescription": "Peterboro - Oxford",
+            "extraInfo": null,
+            "eventNumber": 13,
+            "eventTypeId": 1,
+            "participantType": "Team",
+            "match": {
+              "matchId": 99676,
+              "matchStart": "2026-12-05T16:00:00+01:00",
+              "status": "Inte startat",
+              "statusId": 0,
+              "sportEventStatus": "NotStarted",
+              "statusTime": "2026-11-27T14:29:56+01:00",
+              "coverage": 0,
+              "participants": [
+                {
+                  "id": 35,
+                  "type": "home",
+                  "name": "Peterborough ",
+                  "shortName": "PET",
+                  "mediumName": "Peterboro",
                   "countryId": 2,
                   "countryName": "England",
                   "isoCode": "ENG"
@@ -1444,62 +1716,62 @@
               "result": []
             },
             "odds": {
-              "one": "1,73",
-              "x": "3,85",
-              "two": "4,40"
+              "one": "2,48",
+              "x": "3,65",
+              "two": "2,60"
             },
             "favouriteOdds": {
-              "one": "54.27",
-              "x": "24.39",
-              "two": "21.34"
+              "one": "37.98",
+              "x": "25.80",
+              "two": "36.22"
             },
             "startOdds": {
-              "one": "1,73",
-              "x": "3,85",
-              "two": "4,40"
+              "one": "2,48",
+              "x": "3,65",
+              "two": "2,60"
             },
             "betMetrics": {
               "eventTypeId": 1,
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
+              "distributionDate": "2026-12-01T06:16:36.359+01:00",
+              "distributionRefDate": "2026-12-01T06:15:10.022+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
-                    "odds": "1,73",
-                    "favouriteOdds": "54,27",
-                    "startOdds": "1,73"
+                    "odds": "2,48",
+                    "favouriteOdds": "37,98",
+                    "startOdds": "2,48"
                   },
                   "distribution": {
-                    "distribution": "63",
-                    "refDistribution": "63"
+                    "distribution": "42",
+                    "refDistribution": "42"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "3,85",
-                    "favouriteOdds": "24,39",
-                    "startOdds": "3,85"
+                    "odds": "3,65",
+                    "favouriteOdds": "25,80",
+                    "startOdds": "3,65"
                   },
                   "distribution": {
-                    "distribution": "22",
-                    "refDistribution": "22"
+                    "distribution": "28",
+                    "refDistribution": "28"
                   }
                 },
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "4,40",
-                    "favouriteOdds": "21,34",
-                    "startOdds": "4,40"
+                    "odds": "2,60",
+                    "favouriteOdds": "36,22",
+                    "startOdds": "2,60"
                   },
                   "distribution": {
-                    "distribution": "15",
-                    "refDistribution": "15"
+                    "distribution": "30",
+                    "refDistribution": "30"
                   }
                 }
               ]
@@ -1507,306 +1779,34 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "63",
-              "x": "22",
-              "two": "15",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "63",
-              "refX": "22",
-              "refTwo": "15",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
+              "one": "42",
+              "x": "28",
+              "two": "30",
+              "date": "2026-12-01T06:16:36.359+01:00",
+              "refOne": "42",
+              "refX": "28",
+              "refTwo": "30",
+              "refDate": "2026-12-01T06:15:10.022+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
               {
                 "provider": "BetRadar",
                 "type": "Normal",
-                "id": "72341414"
+                "id": "76661162"
               },
               {
                 "provider": "Kambi",
                 "type": "Normal",
-                "id": "1028143375"
-              }
-            ]
-          },
-          {
-            "cancelled": false,
-            "eventComment": "",
-            "eventDescription": "Sheff W - Reading",
-            "extraInfo": null,
-            "eventNumber": 12,
-            "eventTypeId": 1,
-            "participantType": "Team",
-            "match": {
-              "matchId": 99054,
-              "matchStart": "2026-11-28T16:00:00+01:00",
-              "status": "Inte startat",
-              "statusId": 0,
-              "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:41+01:00",
-              "coverage": 0,
-              "participants": [
-                {
-                  "id": 100,
-                  "type": "home",
-                  "name": "Sheffield W",
-                  "shortName": "SHW",
-                  "mediumName": "Sheff W",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                },
-                {
-                  "id": 31,
-                  "type": "away",
-                  "name": "Reading",
-                  "shortName": "REA",
-                  "mediumName": "Reading",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                }
-              ],
-              "league": {
-                "id": 8,
-                "name": "League One",
-                "country": {
-                  "id": 2,
-                  "name": "England",
-                  "isoCode": "ENG"
-                }
-              },
-              "result": []
-            },
-            "odds": {
-              "one": "2,43",
-              "x": "3,60",
-              "two": "2,65"
-            },
-            "favouriteOdds": {
-              "one": "38.58",
-              "x": "26.04",
-              "two": "35.38"
-            },
-            "startOdds": {
-              "one": "2,33",
-              "x": "3,60",
-              "two": "2,80"
-            },
-            "betMetrics": {
-              "eventTypeId": 1,
-              "eventType": "1X2",
-              "eventSubTypeId": 2,
-              "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
-              "values": [
-                {
-                  "outcome": "1",
-                  "odds": {
-                    "odds": "2,43",
-                    "favouriteOdds": "38,58",
-                    "startOdds": "2,33"
-                  },
-                  "distribution": {
-                    "distribution": "55",
-                    "refDistribution": "55"
-                  }
-                },
-                {
-                  "outcome": "X",
-                  "odds": {
-                    "odds": "3,60",
-                    "favouriteOdds": "26,04",
-                    "startOdds": "3,60"
-                  },
-                  "distribution": {
-                    "distribution": "22",
-                    "refDistribution": "22"
-                  }
-                },
-                {
-                  "outcome": "2",
-                  "odds": {
-                    "odds": "2,65",
-                    "favouriteOdds": "35,38",
-                    "startOdds": "2,80"
-                  },
-                  "distribution": {
-                    "distribution": "23",
-                    "refDistribution": "23"
-                  }
-                }
-              ]
-            },
-            "complementaryBetMetrics": [],
-            "outcomes": null,
-            "svenskaFolket": {
-              "one": "55",
-              "x": "22",
-              "two": "23",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "55",
-              "refX": "22",
-              "refTwo": "23",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
-            },
-            "tioTidningarsTips": null,
-            "providerIds": [
-              {
-                "provider": "BetRadar",
-                "type": "Normal",
-                "id": "72341420"
-              },
-              {
-                "provider": "Kambi",
-                "type": "Normal",
-                "id": "1028143372"
-              }
-            ]
-          },
-          {
-            "cancelled": false,
-            "eventComment": "",
-            "eventDescription": "Wycombe - Bradford",
-            "extraInfo": null,
-            "eventNumber": 13,
-            "eventTypeId": 1,
-            "participantType": "Team",
-            "match": {
-              "matchId": 99039,
-              "matchStart": "2026-11-28T16:00:00+01:00",
-              "status": "Inte startat",
-              "statusId": 0,
-              "sportEventStatus": "NotStarted",
-              "statusTime": "2026-11-18T14:14:32+01:00",
-              "coverage": 0,
-              "participants": [
-                {
-                  "id": 128,
-                  "type": "home",
-                  "name": "Wycombe",
-                  "shortName": "WYW",
-                  "mediumName": "Wycombe",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                },
-                {
-                  "id": 114,
-                  "type": "away",
-                  "name": "Bradford",
-                  "shortName": "BRA",
-                  "mediumName": "Bradford",
-                  "countryId": 2,
-                  "countryName": "England",
-                  "isoCode": "ENG"
-                }
-              ],
-              "league": {
-                "id": 8,
-                "name": "League One",
-                "country": {
-                  "id": 2,
-                  "name": "England",
-                  "isoCode": "ENG"
-                }
-              },
-              "result": []
-            },
-            "odds": {
-              "one": "2,30",
-              "x": "3,35",
-              "two": "3,00"
-            },
-            "favouriteOdds": {
-              "one": "40.76",
-              "x": "27.99",
-              "two": "31.25"
-            },
-            "startOdds": {
-              "one": "2,50",
-              "x": "3,30",
-              "two": "2,75"
-            },
-            "betMetrics": {
-              "eventTypeId": 1,
-              "eventType": "1X2",
-              "eventSubTypeId": 2,
-              "eventSubType": "Fulltid",
-              "distributionDate": "2026-11-28T12:01:02.363+01:00",
-              "distributionRefDate": "2026-11-28T12:00:00.675+01:00",
-              "values": [
-                {
-                  "outcome": "1",
-                  "odds": {
-                    "odds": "2,30",
-                    "favouriteOdds": "40,76",
-                    "startOdds": "2,50"
-                  },
-                  "distribution": {
-                    "distribution": "33",
-                    "refDistribution": "33"
-                  }
-                },
-                {
-                  "outcome": "X",
-                  "odds": {
-                    "odds": "3,35",
-                    "favouriteOdds": "27,99",
-                    "startOdds": "3,30"
-                  },
-                  "distribution": {
-                    "distribution": "34",
-                    "refDistribution": "34"
-                  }
-                },
-                {
-                  "outcome": "2",
-                  "odds": {
-                    "odds": "3,00",
-                    "favouriteOdds": "31,25",
-                    "startOdds": "2,75"
-                  },
-                  "distribution": {
-                    "distribution": "33",
-                    "refDistribution": "33"
-                  }
-                }
-              ]
-            },
-            "complementaryBetMetrics": [],
-            "outcomes": null,
-            "svenskaFolket": {
-              "one": "33",
-              "x": "34",
-              "two": "33",
-              "date": "2026-11-28T12:01:02.363+01:00",
-              "refOne": "33",
-              "refX": "34",
-              "refTwo": "33",
-              "refDate": "2026-11-28T12:00:00.675+01:00"
-            },
-            "tioTidningarsTips": null,
-            "providerIds": [
-              {
-                "provider": "BetRadar",
-                "type": "Normal",
-                "id": "72341428"
-              },
-              {
-                "provider": "Kambi",
-                "type": "Normal",
-                "id": "1028143380"
+                "id": "1029820315"
               }
             ]
           }
         ],
-        "retailerOpenTime": "2026-11-22T19:00:00+01:00",
-        "retailerCloseTime": "2026-11-28T15:59:00+01:00",
-        "retailerCancelCloseTime": "2026-11-28T16:00:00+01:00",
-        "lastDateWithoutTimeOfDay": "2026-11-29T00:00:00+01:00"
+        "retailerOpenTime": "2026-11-30T07:00:00+01:00",
+        "retailerCloseTime": "2026-12-05T15:59:00+01:00",
+        "retailerCancelCloseTime": "2026-12-05T16:00:00+01:00",
+        "lastDateWithoutTimeOfDay": "2026-12-06T00:00:00+01:00"
       }
     ],
     "error": null,
@@ -1814,12 +1814,11 @@
       "elapsedTime": 2,
       "apiVersion": 1
     },
-    "requestId": "b3785b38-fcc3-4343-8b65-2f2c5e552feb",
+    "requestId": "c074dc4c-2077-49a4-8e5e-ad19241975b4",
     "sessionId": null,
-    "deviceId": "83b6e94c-5fdd-4ba3-c074-5fe5ff5ce58e",
+    "deviceId": "2fb9d8d3-5190-4110-caaa-2309c8b9efed",
     "session": null,
     "sessionUser": null,
     "clientInfo": null
-  },
-  "noOpenDraw": true
+  }
 }
