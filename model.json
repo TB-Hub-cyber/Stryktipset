@@ -1,9 +1,9 @@
 {
  "drawNumber": 4982,
- "updatedAt": "2026-12-01T05:18:03Z",
- "sample": 2086,
- "avgHome": 1.533,
- "avgAway": 1.187,
+ "updatedAt": "2026-12-02T00:38:41Z",
+ "sample": 2087,
+ "avgHome": 1.535,
+ "avgAway": 1.183,
  "picks": {
   "99667": "one",
   "99669": "one",
@@ -21,7 +21,7 @@
  "detail": {
   "99667": {
    "p": {
-    "one": 50.4,
+    "one": 50.3,
     "x": 23.4,
     "two": 26.2
    },
@@ -57,12 +57,12 @@
   },
   "99663": {
    "p": {
-    "one": 58.3,
-    "x": 22.3,
-    "two": 19.4
+    "one": 60.5,
+    "x": 21.9,
+    "two": 17.6
    },
-   "lh": 1.88,
-   "la": 0.98,
+   "lh": 1.9,
+   "la": 0.91,
    "sign": "one",
    "home": "Leeds",
    "away": "Ipswich"
@@ -85,7 +85,7 @@
     "x": 26.4,
     "two": 25.9
    },
-   "lh": 1.45,
+   "lh": 1.46,
    "la": 1.0,
    "sign": "one",
    "home": "Bournemouth",
@@ -95,10 +95,10 @@
    "p": {
     "one": 53.2,
     "x": 21.2,
-    "two": 25.6
+    "two": 25.5
    },
    "lh": 2.07,
-   "la": 1.39,
+   "la": 1.38,
    "sign": "one",
    "home": "Cardiff",
    "away": "Lincoln"
@@ -109,7 +109,7 @@
     "x": 27.5,
     "two": 33.0
    },
-   "lh": 1.27,
+   "lh": 1.28,
    "la": 1.14,
    "sign": "one",
    "home": "Charlton",
