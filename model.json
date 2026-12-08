@@ -1,167 +1,154 @@
 {
- "drawNumber": 4982,
- "updatedAt": "2026-12-05T14:51:38Z",
- "sample": 2102,
- "avgHome": 1.539,
- "avgAway": 1.176,
+ "drawNumber": 4983,
+ "updatedAt": "2026-12-08T05:53:00Z",
+ "sample": 2118,
+ "avgHome": 1.536,
+ "avgAway": 1.18,
  "picks": {
-  "99667": "one",
-  "99669": "one",
-  "99666": "one",
-  "99663": "one",
-  "99664": "one",
-  "99665": "one",
-  "99671": "one",
-  "99673": "one",
-  "99672": "one",
-  "99675": "one",
-  "99670": "one",
-  "99674": "one"
+  "100204": "one",
+  "100205": "one",
+  "100202": "one",
+  "100203": "two",
+  "100209": "one",
+  "100208": "one",
+  "100212": "one",
+  "100210": "one",
+  "100211": "one",
+  "100206": "one",
+  "100207": "one"
  },
  "detail": {
-  "99667": {
+  "100204": {
    "p": {
-    "one": 48.7,
-    "x": 24.0,
-    "two": 27.4
+    "one": 55.0,
+    "x": 22.3,
+    "two": 22.7
    },
-   "lh": 1.7,
-   "la": 1.21,
+   "lh": 1.9,
+   "la": 1.14,
    "sign": "one",
-   "home": "Brentford",
-   "away": "Manchester City"
+   "home": "Manchester City",
+   "away": "Chelsea"
   },
-  "99669": {
+  "100205": {
    "p": {
-    "one": 43.0,
-    "x": 22.6,
-    "two": 34.4
+    "one": 48.6,
+    "x": 26.0,
+    "two": 25.3
    },
-   "lh": 1.79,
-   "la": 1.59,
+   "lh": 1.49,
+   "la": 1.0,
    "sign": "one",
-   "home": "Manchester United",
-   "away": "Coventry"
+   "home": "Liverpool",
+   "away": "Leeds"
   },
-  "99666": {
+  "100202": {
    "p": {
-    "one": 55.5,
-    "x": 23.0,
+    "one": 42.1,
+    "x": 25.8,
+    "two": 32.1
+   },
+   "lh": 1.45,
+   "la": 1.23,
+   "sign": "one",
+   "home": "Ipswich",
+   "away": "Newcastle"
+  },
+  "100203": {
+   "p": {
+    "one": 34.2,
+    "x": 25.1,
+    "two": 40.7
+   },
+   "lh": 1.33,
+   "la": 1.48,
+   "sign": "two",
+   "home": "Fulham",
+   "away": "Brentford"
+  },
+  "100209": {
+   "p": {
+    "one": 52.9,
+    "x": 25.5,
     "two": 21.5
    },
-   "lh": 1.81,
-   "la": 1.04,
+   "lh": 1.55,
+   "la": 0.89,
    "sign": "one",
-   "home": "Aston Villa",
-   "away": "Crystal Palace"
+   "home": "Blackburn",
+   "away": "Derby"
   },
-  "99663": {
+  "100208": {
    "p": {
-    "one": 60.3,
-    "x": 22.0,
-    "two": 17.7
+    "one": 39.6,
+    "x": 21.0,
+    "two": 39.4
    },
-   "lh": 1.89,
-   "la": 0.91,
-   "sign": "one",
-   "home": "Leeds",
-   "away": "Ipswich"
-  },
-  "99664": {
-   "p": {
-    "one": 37.1,
-    "x": 28.1,
-    "two": 34.8
-   },
-   "lh": 1.19,
-   "la": 1.14,
-   "sign": "one",
-   "home": "Nottingham",
-   "away": "Brighton"
-  },
-  "99665": {
-   "p": {
-    "one": 46.4,
-    "x": 27.8,
-    "two": 25.8
-   },
-   "lh": 1.34,
-   "la": 0.92,
-   "sign": "one",
-   "home": "Bournemouth",
-   "away": "Hull"
-  },
-  "99671": {
-   "p": {
-    "one": 53.1,
-    "x": 21.3,
-    "two": 25.6
-   },
-   "lh": 2.06,
-   "la": 1.38,
+   "lh": 1.95,
+   "la": 1.94,
    "sign": "one",
    "home": "Cardiff",
-   "away": "Lincoln"
+   "away": "Southampton"
   },
-  "99673": {
+  "100212": {
    "p": {
-    "one": 39.7,
-    "x": 27.4,
-    "two": 32.9
+    "one": 51.7,
+    "x": 22.6,
+    "two": 25.7
    },
-   "lh": 1.28,
-   "la": 1.14,
+   "lh": 1.87,
+   "la": 1.26,
    "sign": "one",
    "home": "Charlton",
-   "away": "Birmingham"
+   "away": "Swansea"
   },
-  "99672": {
+  "100210": {
    "p": {
-    "one": 44.1,
-    "x": 27.2,
-    "two": 28.7
+    "one": 38.6,
+    "x": 28.2,
+    "two": 33.1
    },
-   "lh": 1.36,
-   "la": 1.04,
-   "sign": "one",
-   "home": "Norwich",
-   "away": "Wrexham"
-  },
-  "99675": {
-   "p": {
-    "one": 38.0,
-    "x": 25.8,
-    "two": 36.2
-   },
-   "lh": 1.37,
-   "la": 1.33,
-   "sign": "one",
-   "home": "Portsmouth",
-   "away": "West Bromwich"
-  },
-  "99670": {
-   "p": {
-    "one": 50.8,
-    "x": 26.6,
-    "two": 22.6
-   },
-   "lh": 1.46,
-   "la": 0.87,
-   "sign": "one",
-   "home": "Stoke",
-   "away": "Queens Park Rangers"
-  },
-  "99674": {
-   "p": {
-    "one": 46.4,
-    "x": 25.8,
-    "two": 27.8
-   },
-   "lh": 1.5,
+   "lh": 1.21,
    "la": 1.1,
    "sign": "one",
+   "home": "Portsmouth",
+   "away": "Birmingham"
+  },
+  "100211": {
+   "p": {
+    "one": 56.0,
+    "x": 21.7,
+    "two": 22.3
+   },
+   "lh": 1.97,
+   "la": 1.17,
+   "sign": "one",
+   "home": "Sheffield U",
+   "away": "Burnley"
+  },
+  "100206": {
+   "p": {
+    "one": 42.0,
+    "x": 27.1,
+    "two": 30.9
+   },
+   "lh": 1.34,
+   "la": 1.11,
+   "sign": "one",
+   "home": "West Ham",
+   "away": "Bristol City"
+  },
+  "100207": {
+   "p": {
+    "one": 60.8,
+    "x": 21.7,
+    "two": 17.5
+   },
+   "lh": 1.92,
+   "la": 0.92,
+   "sign": "one",
    "home": "Wolverhampton",
-   "away": "Southampton"
+   "away": "Millwall"
   }
  }
 }
