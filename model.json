@@ -1,154 +1,141 @@
 {
- "drawNumber": 4983,
- "updatedAt": "2026-12-12T10:50:26Z",
- "sample": 2130,
+ "drawNumber": 4984,
+ "updatedAt": "2026-12-15T09:04:31Z",
+ "sample": 2151,
  "avgHome": 1.531,
- "avgAway": 1.183,
+ "avgAway": 1.205,
  "picks": {
-  "100204": "one",
-  "100205": "one",
-  "100202": "one",
-  "100203": "two",
-  "100209": "one",
-  "100208": "one",
-  "100212": "one",
-  "100210": "one",
-  "100211": "one",
-  "100206": "one",
-  "100207": "one"
+  "100847": "one",
+  "100846": "one",
+  "100850": "one",
+  "100849": "one",
+  "100842": "one",
+  "100837": "one",
+  "100844": "one",
+  "100841": "one",
+  "100848": "one",
+  "100836": "one"
  },
  "detail": {
-  "100204": {
+  "100847": {
    "p": {
-    "one": 54.8,
-    "x": 22.4,
-    "two": 22.8
+    "one": 41.9,
+    "x": 29.5,
+    "two": 28.6
    },
-   "lh": 1.89,
-   "la": 1.14,
-   "sign": "one",
-   "home": "Manchester City",
-   "away": "Chelsea"
-  },
-  "100205": {
-   "p": {
-    "one": 48.6,
-    "x": 26.0,
-    "two": 25.4
-   },
-   "lh": 1.5,
-   "la": 1.0,
+   "lh": 1.19,
+   "la": 0.93,
    "sign": "one",
    "home": "Liverpool",
-   "away": "Leeds"
+   "away": "Tottenham"
   },
-  "100202": {
+  "100846": {
    "p": {
-    "one": 42.1,
-    "x": 25.8,
-    "two": 32.1
-   },
-   "lh": 1.45,
-   "la": 1.23,
-   "sign": "one",
-   "home": "Ipswich",
-   "away": "Newcastle"
-  },
-  "100203": {
-   "p": {
-    "one": 34.3,
-    "x": 25.2,
-    "two": 40.5
-   },
-   "lh": 1.34,
-   "la": 1.47,
-   "sign": "two",
-   "home": "Fulham",
-   "away": "Brentford"
-  },
-  "100209": {
-   "p": {
-    "one": 52.5,
-    "x": 24.9,
-    "two": 22.6
+    "one": 43.9,
+    "x": 24.3,
+    "two": 31.8
    },
    "lh": 1.61,
-   "la": 0.96,
+   "la": 1.34,
    "sign": "one",
-   "home": "Blackburn",
-   "away": "Derby"
+   "home": "Manchester City",
+   "away": "Hull"
   },
-  "100208": {
+  "100850": {
    "p": {
-    "one": 39.7,
-    "x": 21.1,
-    "two": 39.2
+    "one": 51.7,
+    "x": 27.1,
+    "two": 21.2
    },
-   "lh": 1.94,
-   "la": 1.92,
+   "lh": 1.43,
+   "la": 0.81,
    "sign": "one",
-   "home": "Cardiff",
-   "away": "Southampton"
+   "home": "Leeds",
+   "away": "Fulham"
   },
-  "100212": {
+  "100849": {
    "p": {
-    "one": 51.6,
-    "x": 22.6,
-    "two": 25.8
+    "one": 53.4,
+    "x": 25.4,
+    "two": 21.1
    },
-   "lh": 1.86,
-   "la": 1.26,
+   "lh": 1.56,
+   "la": 0.88,
    "sign": "one",
-   "home": "Charlton",
-   "away": "Swansea"
+   "home": "Bournemouth",
+   "away": "Coventry"
   },
-  "100210": {
+  "100842": {
    "p": {
-    "one": 38.7,
-    "x": 28.2,
+    "one": 37.8,
+    "x": 29.0,
     "two": 33.1
    },
-   "lh": 1.22,
-   "la": 1.1,
+   "lh": 1.15,
+   "la": 1.06,
    "sign": "one",
-   "home": "Portsmouth",
-   "away": "Birmingham"
+   "home": "Burnley",
+   "away": "Stoke"
   },
-  "100211": {
+  "100837": {
    "p": {
-    "one": 54.6,
+    "one": 57.8,
     "x": 22.4,
-    "two": 22.9
+    "two": 19.9
    },
-   "lh": 1.89,
-   "la": 1.15,
+   "lh": 1.87,
+   "la": 1.0,
    "sign": "one",
-   "home": "Sheffield U",
-   "away": "Burnley"
+   "home": "Derby",
+   "away": "Lincoln"
   },
-  "100206": {
+  "100844": {
    "p": {
-    "one": 43.1,
-    "x": 27.2,
-    "two": 29.7
+    "one": 50.5,
+    "x": 28.1,
+    "two": 21.4
    },
    "lh": 1.35,
-   "la": 1.07,
+   "la": 0.77,
    "sign": "one",
-   "home": "West Ham",
-   "away": "Bristol City"
+   "home": "Middlesbrough",
+   "away": "Portsmouth"
   },
-  "100207": {
+  "100841": {
    "p": {
-    "one": 60.6,
-    "x": 21.8,
-    "two": 17.6
+    "one": 41.6,
+    "x": 28.2,
+    "two": 30.2
    },
-   "lh": 1.92,
-   "la": 0.92,
+   "lh": 1.26,
+   "la": 1.03,
    "sign": "one",
-   "home": "Wolverhampton",
-   "away": "Millwall"
+   "home": "Norwich",
+   "away": "Wolverhampton"
+  },
+  "100848": {
+   "p": {
+    "one": 62.0,
+    "x": 21.3,
+    "two": 16.7
+   },
+   "lh": 1.96,
+   "la": 0.9,
+   "sign": "one",
+   "home": "Southampton",
+   "away": "Blackburn"
+  },
+  "100836": {
+   "p": {
+    "one": 54.2,
+    "x": 25.8,
+    "two": 20.0
+   },
+   "lh": 1.53,
+   "la": 0.82,
+   "sign": "one",
+   "home": "Wrexham",
+   "away": "Queens Park Rangers"
   }
  }
 }
