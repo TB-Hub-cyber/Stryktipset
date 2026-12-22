@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-22T04:42:24Z",
+  "fetchedAt": "2026-12-22T13:06:59Z",
   "draw": {
     "draws": [
       {
         "productName": "Stryktipset",
         "seasonLastDraw": false,
         "productId": 1,
-        "currentNetSale": "1061130,00",
+        "currentNetSale": "1616234,00",
         "regCloseDescription": "Stryktipset v 52, stänger 2026-12-26 15:59",
         "extraInfo": null,
         "drawNumber": 4985,
@@ -103,8 +103,8 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
@@ -114,8 +114,8 @@
                     "startOdds": "4,00"
                   },
                   "distribution": {
-                    "distribution": "36",
-                    "refDistribution": "36"
+                    "distribution": "33",
+                    "refDistribution": "33"
                   }
                 },
                 {
@@ -126,8 +126,8 @@
                     "startOdds": "4,20"
                   },
                   "distribution": {
-                    "distribution": "23",
-                    "refDistribution": "23"
+                    "distribution": "24",
+                    "refDistribution": "24"
                   }
                 },
                 {
@@ -138,8 +138,8 @@
                     "startOdds": "1,84"
                   },
                   "distribution": {
-                    "distribution": "41",
-                    "refDistribution": "41"
+                    "distribution": "43",
+                    "refDistribution": "43"
                   }
                 }
               ]
@@ -147,14 +147,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "36",
-              "x": "23",
-              "two": "41",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "36",
-              "refX": "23",
-              "refTwo": "41",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "one": "33",
+              "x": "24",
+              "two": "43",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "33",
+              "refX": "24",
+              "refTwo": "43",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -220,14 +220,14 @@
               "result": []
             },
             "odds": {
-              "one": "6,00",
-              "x": "4,50",
-              "two": "1,57"
+              "one": "6,25",
+              "x": "4,60",
+              "two": "1,55"
             },
             "favouriteOdds": {
-              "one": "16.25",
-              "x": "21.66",
-              "two": "62.09"
+              "one": "15.65",
+              "x": "21.26",
+              "two": "63.09"
             },
             "startOdds": {
               "one": "5,50",
@@ -239,43 +239,43 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
-                    "odds": "6,00",
-                    "favouriteOdds": "16,25",
+                    "odds": "6,25",
+                    "favouriteOdds": "15,65",
                     "startOdds": "5,50"
                   },
                   "distribution": {
-                    "distribution": "33",
-                    "refDistribution": "33"
+                    "distribution": "29",
+                    "refDistribution": "29"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "4,50",
-                    "favouriteOdds": "21,66",
+                    "odds": "4,60",
+                    "favouriteOdds": "21,26",
                     "startOdds": "4,35"
                   },
                   "distribution": {
-                    "distribution": "25",
-                    "refDistribution": "25"
+                    "distribution": "24",
+                    "refDistribution": "24"
                   }
                 },
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "1,57",
-                    "favouriteOdds": "62,09",
+                    "odds": "1,55",
+                    "favouriteOdds": "63,09",
                     "startOdds": "1,61"
                   },
                   "distribution": {
-                    "distribution": "42",
-                    "refDistribution": "42"
+                    "distribution": "47",
+                    "refDistribution": "47"
                   }
                 }
               ]
@@ -283,14 +283,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "33",
-              "x": "25",
-              "two": "42",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "33",
-              "refX": "25",
-              "refTwo": "42",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "one": "29",
+              "x": "24",
+              "two": "47",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "29",
+              "refX": "24",
+              "refTwo": "47",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -356,14 +356,14 @@
               "result": []
             },
             "odds": {
-              "one": "1,87",
-              "x": "3,65",
-              "two": "4,70"
+              "one": "1,83",
+              "x": "3,70",
+              "two": "4,90"
             },
             "favouriteOdds": {
-              "one": "52.35",
-              "x": "26.82",
-              "two": "20.83"
+              "one": "53.53",
+              "x": "26.48",
+              "two": "19.99"
             },
             "startOdds": {
               "one": "1,87",
@@ -375,26 +375,26 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
-                    "odds": "1,87",
-                    "favouriteOdds": "52,35",
+                    "odds": "1,83",
+                    "favouriteOdds": "53,53",
                     "startOdds": "1,87"
                   },
                   "distribution": {
-                    "distribution": "56",
-                    "refDistribution": "56"
+                    "distribution": "59",
+                    "refDistribution": "59"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "3,65",
-                    "favouriteOdds": "26,82",
+                    "odds": "3,70",
+                    "favouriteOdds": "26,48",
                     "startOdds": "3,60"
                   },
                   "distribution": {
@@ -405,13 +405,13 @@
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "4,70",
-                    "favouriteOdds": "20,83",
+                    "odds": "4,90",
+                    "favouriteOdds": "19,99",
                     "startOdds": "4,60"
                   },
                   "distribution": {
-                    "distribution": "20",
-                    "refDistribution": "20"
+                    "distribution": "17",
+                    "refDistribution": "17"
                   }
                 }
               ]
@@ -419,14 +419,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "56",
+              "one": "59",
               "x": "24",
-              "two": "20",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "56",
+              "two": "17",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "59",
               "refX": "24",
-              "refTwo": "20",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "refTwo": "17",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -511,8 +511,8 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
@@ -522,8 +522,8 @@
                     "startOdds": "3,55"
                   },
                   "distribution": {
-                    "distribution": "32",
-                    "refDistribution": "32"
+                    "distribution": "27",
+                    "refDistribution": "27"
                   }
                 },
                 {
@@ -535,7 +535,7 @@
                   },
                   "distribution": {
                     "distribution": "25",
-                    "refDistribution": "24"
+                    "refDistribution": "25"
                   }
                 },
                 {
@@ -546,8 +546,8 @@
                     "startOdds": "2,08"
                   },
                   "distribution": {
-                    "distribution": "43",
-                    "refDistribution": "44"
+                    "distribution": "48",
+                    "refDistribution": "48"
                   }
                 }
               ]
@@ -555,14 +555,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "32",
+              "one": "27",
               "x": "25",
-              "two": "43",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "32",
-              "refX": "24",
-              "refTwo": "44",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "two": "48",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "27",
+              "refX": "25",
+              "refTwo": "48",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -628,14 +628,14 @@
               "result": []
             },
             "odds": {
-              "one": "2,20",
+              "one": "2,18",
               "x": "3,80",
               "two": "3,30"
             },
             "favouriteOdds": {
-              "one": "44.53",
-              "x": "25.78",
-              "two": "29.69"
+              "one": "44.76",
+              "x": "25.68",
+              "two": "29.57"
             },
             "startOdds": {
               "one": "2,18",
@@ -647,26 +647,26 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
-                    "odds": "2,20",
-                    "favouriteOdds": "44,53",
+                    "odds": "2,18",
+                    "favouriteOdds": "44,76",
                     "startOdds": "2,18"
                   },
                   "distribution": {
-                    "distribution": "48",
-                    "refDistribution": "48"
+                    "distribution": "49",
+                    "refDistribution": "49"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
                     "odds": "3,80",
-                    "favouriteOdds": "25,78",
+                    "favouriteOdds": "25,68",
                     "startOdds": "3,75"
                   },
                   "distribution": {
@@ -678,12 +678,12 @@
                   "outcome": "2",
                   "odds": {
                     "odds": "3,30",
-                    "favouriteOdds": "29,69",
+                    "favouriteOdds": "29,57",
                     "startOdds": "3,25"
                   },
                   "distribution": {
-                    "distribution": "25",
-                    "refDistribution": "25"
+                    "distribution": "24",
+                    "refDistribution": "24"
                   }
                 }
               ]
@@ -691,14 +691,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "48",
+              "one": "49",
               "x": "27",
-              "two": "25",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "48",
+              "two": "24",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "49",
               "refX": "27",
-              "refTwo": "25",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "refTwo": "24",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -765,13 +765,13 @@
             },
             "odds": {
               "one": "4,70",
-              "x": "4,25",
-              "two": "1,74"
+              "x": "4,20",
+              "two": "1,75"
             },
             "favouriteOdds": {
-              "one": "20.80",
-              "x": "23.01",
-              "two": "56.19"
+              "one": "20.81",
+              "x": "23.29",
+              "two": "55.90"
             },
             "startOdds": {
               "one": "4,10",
@@ -783,26 +783,26 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
                     "odds": "4,70",
-                    "favouriteOdds": "20,80",
+                    "favouriteOdds": "20,81",
                     "startOdds": "4,10"
                   },
                   "distribution": {
-                    "distribution": "29",
-                    "refDistribution": "29"
+                    "distribution": "24",
+                    "refDistribution": "24"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "4,25",
-                    "favouriteOdds": "23,01",
+                    "odds": "4,20",
+                    "favouriteOdds": "23,29",
                     "startOdds": "4,00"
                   },
                   "distribution": {
@@ -813,13 +813,13 @@
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "1,74",
-                    "favouriteOdds": "56,19",
+                    "odds": "1,75",
+                    "favouriteOdds": "55,90",
                     "startOdds": "1,86"
                   },
                   "distribution": {
-                    "distribution": "49",
-                    "refDistribution": "49"
+                    "distribution": "54",
+                    "refDistribution": "54"
                   }
                 }
               ]
@@ -827,14 +827,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "29",
+              "one": "24",
               "x": "22",
-              "two": "49",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "29",
+              "two": "54",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "24",
               "refX": "22",
-              "refTwo": "49",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "refTwo": "54",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -901,13 +901,13 @@
             },
             "odds": {
               "one": "3,45",
-              "x": "3,60",
-              "two": "2,16"
+              "x": "3,55",
+              "two": "2,17"
             },
             "favouriteOdds": {
-              "one": "28.13",
-              "x": "26.95",
-              "two": "44.92"
+              "one": "28.08",
+              "x": "27.29",
+              "two": "44.64"
             },
             "startOdds": {
               "one": "3,40",
@@ -919,26 +919,26 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
                     "odds": "3,45",
-                    "favouriteOdds": "28,13",
+                    "favouriteOdds": "28,08",
                     "startOdds": "3,40"
                   },
                   "distribution": {
-                    "distribution": "38",
-                    "refDistribution": "38"
+                    "distribution": "36",
+                    "refDistribution": "36"
                   }
                 },
                 {
                   "outcome": "X",
                   "odds": {
-                    "odds": "3,60",
-                    "favouriteOdds": "26,95",
+                    "odds": "3,55",
+                    "favouriteOdds": "27,29",
                     "startOdds": "3,55"
                   },
                   "distribution": {
@@ -949,13 +949,13 @@
                 {
                   "outcome": "2",
                   "odds": {
-                    "odds": "2,16",
-                    "favouriteOdds": "44,92",
+                    "odds": "2,17",
+                    "favouriteOdds": "44,64",
                     "startOdds": "2,18"
                   },
                   "distribution": {
-                    "distribution": "35",
-                    "refDistribution": "35"
+                    "distribution": "37",
+                    "refDistribution": "37"
                   }
                 }
               ]
@@ -963,14 +963,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "38",
+              "one": "36",
               "x": "27",
-              "two": "35",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "38",
+              "two": "37",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "36",
               "refX": "27",
-              "refTwo": "35",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "refTwo": "37",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -1055,8 +1055,8 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
@@ -1066,8 +1066,8 @@
                     "startOdds": "2,08"
                   },
                   "distribution": {
-                    "distribution": "50",
-                    "refDistribution": "50"
+                    "distribution": "54",
+                    "refDistribution": "54"
                   }
                 },
                 {
@@ -1078,8 +1078,8 @@
                     "startOdds": "3,95"
                   },
                   "distribution": {
-                    "distribution": "28",
-                    "refDistribution": "28"
+                    "distribution": "26",
+                    "refDistribution": "26"
                   }
                 },
                 {
@@ -1090,8 +1090,8 @@
                     "startOdds": "3,30"
                   },
                   "distribution": {
-                    "distribution": "22",
-                    "refDistribution": "22"
+                    "distribution": "20",
+                    "refDistribution": "20"
                   }
                 }
               ]
@@ -1099,14 +1099,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "50",
-              "x": "28",
-              "two": "22",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "50",
-              "refX": "28",
-              "refTwo": "22",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "one": "54",
+              "x": "26",
+              "two": "20",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "54",
+              "refX": "26",
+              "refTwo": "20",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -1191,8 +1191,8 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
@@ -1202,8 +1202,8 @@
                     "startOdds": "4,00"
                   },
                   "distribution": {
-                    "distribution": "33",
-                    "refDistribution": "33"
+                    "distribution": "30",
+                    "refDistribution": "30"
                   }
                 },
                 {
@@ -1226,8 +1226,8 @@
                     "startOdds": "1,94"
                   },
                   "distribution": {
-                    "distribution": "42",
-                    "refDistribution": "42"
+                    "distribution": "45",
+                    "refDistribution": "45"
                   }
                 }
               ]
@@ -1235,14 +1235,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "33",
+              "one": "30",
               "x": "25",
-              "two": "42",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "33",
+              "two": "45",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "30",
               "refX": "25",
-              "refTwo": "42",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "refTwo": "45",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -1309,13 +1309,13 @@
             },
             "odds": {
               "one": "4,00",
-              "x": "3,50",
-              "two": "2,02"
+              "x": "3,55",
+              "two": "2,00"
             },
             "favouriteOdds": {
-              "one": "24.25",
-              "x": "27.72",
-              "two": "48.03"
+              "one": "24.23",
+              "x": "27.30",
+              "two": "48.46"
             },
             "startOdds": {
               "one": "3,80",
@@ -1327,27 +1327,15 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
                   "odds": {
                     "odds": "4,00",
-                    "favouriteOdds": "24,25",
+                    "favouriteOdds": "24,23",
                     "startOdds": "3,80"
-                  },
-                  "distribution": {
-                    "distribution": "30",
-                    "refDistribution": "30"
-                  }
-                },
-                {
-                  "outcome": "X",
-                  "odds": {
-                    "odds": "3,50",
-                    "favouriteOdds": "27,72",
-                    "startOdds": "3,45"
                   },
                   "distribution": {
                     "distribution": "26",
@@ -1355,15 +1343,27 @@
                   }
                 },
                 {
+                  "outcome": "X",
+                  "odds": {
+                    "odds": "3,55",
+                    "favouriteOdds": "27,30",
+                    "startOdds": "3,45"
+                  },
+                  "distribution": {
+                    "distribution": "25",
+                    "refDistribution": "25"
+                  }
+                },
+                {
                   "outcome": "2",
                   "odds": {
-                    "odds": "2,02",
-                    "favouriteOdds": "48,03",
+                    "odds": "2,00",
+                    "favouriteOdds": "48,46",
                     "startOdds": "2,10"
                   },
                   "distribution": {
-                    "distribution": "44",
-                    "refDistribution": "44"
+                    "distribution": "49",
+                    "refDistribution": "49"
                   }
                 }
               ]
@@ -1371,14 +1371,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "30",
-              "x": "26",
-              "two": "44",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "30",
-              "refX": "26",
-              "refTwo": "44",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "one": "26",
+              "x": "25",
+              "two": "49",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "26",
+              "refX": "25",
+              "refTwo": "49",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -1463,8 +1463,8 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
@@ -1474,8 +1474,8 @@
                     "startOdds": "2,28"
                   },
                   "distribution": {
-                    "distribution": "55",
-                    "refDistribution": "55"
+                    "distribution": "58",
+                    "refDistribution": "58"
                   }
                 },
                 {
@@ -1486,8 +1486,8 @@
                     "startOdds": "3,25"
                   },
                   "distribution": {
-                    "distribution": "24",
-                    "refDistribution": "24"
+                    "distribution": "22",
+                    "refDistribution": "22"
                   }
                 },
                 {
@@ -1498,8 +1498,8 @@
                     "startOdds": "3,50"
                   },
                   "distribution": {
-                    "distribution": "21",
-                    "refDistribution": "21"
+                    "distribution": "20",
+                    "refDistribution": "20"
                   }
                 }
               ]
@@ -1507,14 +1507,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "55",
-              "x": "24",
-              "two": "21",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "55",
-              "refX": "24",
-              "refTwo": "21",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "one": "58",
+              "x": "22",
+              "two": "20",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "58",
+              "refX": "22",
+              "refTwo": "20",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -1599,8 +1599,8 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
@@ -1646,11 +1646,11 @@
               "one": "42",
               "x": "29",
               "two": "29",
-              "date": "2026-12-22T05:41:55.528+01:00",
+              "date": "2026-12-22T14:06:24.774+01:00",
               "refOne": "42",
               "refX": "29",
               "refTwo": "29",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -1735,8 +1735,8 @@
               "eventType": "1X2",
               "eventSubTypeId": 2,
               "eventSubType": "Fulltid",
-              "distributionDate": "2026-12-22T05:41:55.528+01:00",
-              "distributionRefDate": "2026-12-22T05:40:36.802+01:00",
+              "distributionDate": "2026-12-22T14:06:24.774+01:00",
+              "distributionRefDate": "2026-12-22T14:05:22.209+01:00",
               "values": [
                 {
                   "outcome": "1",
@@ -1746,8 +1746,8 @@
                     "startOdds": "1,72"
                   },
                   "distribution": {
-                    "distribution": "55",
-                    "refDistribution": "55"
+                    "distribution": "57",
+                    "refDistribution": "57"
                   }
                 },
                 {
@@ -1770,8 +1770,8 @@
                     "startOdds": "4,60"
                   },
                   "distribution": {
-                    "distribution": "20",
-                    "refDistribution": "20"
+                    "distribution": "18",
+                    "refDistribution": "18"
                   }
                 }
               ]
@@ -1779,14 +1779,14 @@
             "complementaryBetMetrics": [],
             "outcomes": null,
             "svenskaFolket": {
-              "one": "55",
+              "one": "57",
               "x": "25",
-              "two": "20",
-              "date": "2026-12-22T05:41:55.528+01:00",
-              "refOne": "55",
+              "two": "18",
+              "date": "2026-12-22T14:06:24.774+01:00",
+              "refOne": "57",
               "refX": "25",
-              "refTwo": "20",
-              "refDate": "2026-12-22T05:40:36.802+01:00"
+              "refTwo": "18",
+              "refDate": "2026-12-22T14:05:22.209+01:00"
             },
             "tioTidningarsTips": null,
             "providerIds": [
@@ -1814,9 +1814,9 @@
       "elapsedTime": 2,
       "apiVersion": 1
     },
-    "requestId": "bef912cc-3a01-403a-8c29-7432c8c4caae",
+    "requestId": "d55645b0-2e64-4093-8c95-0944df7b406a",
     "sessionId": null,
-    "deviceId": "13b3cdaf-8b2c-44fe-8927-b598741e898d",
+    "deviceId": "9edbaabc-e2d8-47d4-e987-ca34bec42353",
     "session": null,
     "sessionUser": null,
     "clientInfo": null
