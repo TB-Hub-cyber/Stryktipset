@@ -1,429 +1,315 @@
 {
- "drawNumber": 4985,
- "updatedAt": "2026-12-26T09:14:51Z",
+ "drawNumber": 4986,
+ "updatedAt": "2027-01-02T09:45:48Z",
  "model": "gpt-4o-mini",
  "matches": {
-  "101100": {
-   "home": "Newcastle",
-   "away": "Manchester City",
-   "items": [],
-   "checkedAt": "2026-12-26T09:13:37Z"
-  },
-  "101097": {
-   "home": "Hull",
-   "away": "Liverpool",
+  "101963": {
+   "home": "Bournemouth",
+   "away": "Aston Villa",
    "items": [
     {
-     "team": "Hull",
-     "text": "Lewie Coyle missar matchen mot Liverpool efter att ha fått en smäll mot huvudet mot Manchester City.",
-     "source": "We Are Hull City",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/23/match-preview-liverpool-h/",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Hull",
-     "text": "Ryan Giles är osäker inför matchen mot Liverpool på grund av en vadskada.",
-     "source": "We Are Hull City",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/23/match-preview-liverpool-h/",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Hull",
-     "text": "Oli McBurnie, Tim Iroegbunam och Hidemasa Morita är fortsatt borta på grund av skador.",
-     "source": "We Are Hull City",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/23/match-preview-liverpool-h/",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Hull",
-     "text": "Matt Targett är tillbaka i individuell träning men förväntas vara borta i ytterligare tre veckor.",
-     "source": "We Are Hull City",
-     "url": "https://www.wearehullcity.co.uk/news/2026/december/18/match-preview-manchester-city-a/",
-     "date": "2026-12-18",
-     "trusted": true
-    },
-    {
-     "team": "Liverpool",
-     "text": "Virgil van Dijk är borta på grund av en knäskada.",
+     "team": "Bournemouth",
+     "text": "James Hill är osäker inför matchen mot Aston Villa efter att ha ådragit sig en huvudskada mot Crystal Palace.",
      "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Liverpool",
-     "text": "Ryan Gravenberch är osäker inför matchen mot Hull på grund av en hälskada.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Liverpool",
-     "text": "Giovanni Leoni är borta på grund av en korsbandsskada.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Liverpool",
-     "text": "Conor Bradley är osäker inför matchen mot Hull på grund av en knäskada.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
-     "date": "2026-12-23",
-     "trusted": true
-    }
-   ],
-   "checkedAt": "2026-12-26T09:13:44Z"
-  },
-  "101091": {
-   "home": "Everton",
-   "away": "Sunderland",
-   "items": [
-    {
-     "team": "Everton",
-     "text": "James Garner missar matchen mot Sunderland på grund av avstängning efter att ha fått sin femte gula kort i säsongen mot Nottingham Forest.",
-     "source": "Everton Football Club",
-     "url": "https://www.evertonfc.com/news/2026/december/24/garner-misses-out-as-everton-team-news-revealed-for-sunderland-clash/",
-     "date": "2026-12-24",
-     "trusted": true
-    },
-    {
-     "team": "Everton",
-     "text": "Christian Nørgaard är en långtidsskadad efter en operation för att åtgärda ett hälproblem.",
-     "source": "Everton Football Club",
-     "url": "https://www.evertonfc.com/news/2026/december/24/garner-misses-out-as-everton-team-news-revealed-for-sunderland-clash/",
-     "date": "2026-12-24",
-     "trusted": true
-    },
-    {
-     "team": "Everton",
-     "text": "Tränare David Moyes har berömt medicinska teamet för att hålla spelarna friska och undvika sjukdomar i truppen.",
-     "source": "Everton Football Club",
-     "url": "https://www.evertonfc.com/news/2026/december/24/garner-misses-out-as-everton-team-news-revealed-for-sunderland-clash/",
-     "date": "2026-12-24",
-     "trusted": true
-    },
-    {
-     "team": "Sunderland",
-     "text": "Wilson Isidor, Dan Ballard och Chris Rigg kan vara tillgängliga efter respektive skador.",
-     "source": "Everton Football Club",
-     "url": "https://www.evertonfc.com/news/2026/december/24/garner-misses-out-as-everton-team-news-revealed-for-sunderland-clash/",
-     "date": "2026-12-24",
-     "trusted": true
-    },
-    {
-     "team": "Sunderland",
-     "text": "Granit Xhaka och Brian Brobbey är avstängda från matchen mot Everton.",
-     "source": "Everton Football Club",
-     "url": "https://www.evertonfc.com/news/2026/december/24/garner-misses-out-as-everton-team-news-revealed-for-sunderland-clash/",
-     "date": "2026-12-24",
-     "trusted": true
-    },
-    {
-     "team": "Sunderland",
-     "text": "Chemsdine Talbi, Omar Alderete, Enzo Le Fee, Romaine Mundle och Alan Browne kommer att genomgå sena fitnesskontroller före matchen mot Everton.",
-     "source": "Everton Football Club",
-     "url": "https://www.evertonfc.com/news/2026/december/24/garner-misses-out-as-everton-team-news-revealed-for-sunderland-clash/",
-     "date": "2026-12-24",
-     "trusted": true
-    },
-    {
-     "team": "Sunderland",
-     "text": "Tränare David Moyes har berömt Sunderland för deras prestationer efter uppflyttningen och deras framgång i Europa.",
-     "source": "Everton Football Club",
-     "url": "https://www.evertonfc.com/news/2026/december/23/watch-moyes--press-conference--9-30am-gmt----follow-live-blog/",
-     "date": "2026-12-23",
-     "trusted": true
-    }
-   ],
-   "checkedAt": "2026-12-26T09:13:54Z"
-  },
-  "101095": {
-   "home": "Fulham",
-   "away": "Brighton",
-   "items": [
-    {
-     "team": "Fulham",
-     "text": "Emile Smith Rowe och Hugo Larsson har tränat denna vecka, men Brighton-matchen den 26 december kan vara en mer sannolik återkomst för båda.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/ar/news/4797395/matchday-preview-leeds",
-     "date": "2026-12-18",
-     "trusted": true
-    },
-    {
-     "team": "Fulham",
-     "text": "Benjamin Lecomte, Ryan Sessegnon, Josh King och Oscar Bobb är alla skadade och missar matchen mot Leeds United den 19 december.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/ar/news/4797395/matchday-preview-leeds",
-     "date": "2026-12-18",
-     "trusted": true
-    },
-    {
-     "team": "Fulham",
-     "text": "Emile Smith Rowe och Hugo Larsson har tränat denna vecka, men Brighton-matchen den 26 december kan vara en mer sannolik återkomst för båda.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/ar/news/4797395/matchday-preview-leeds",
-     "date": "2026-12-18",
-     "trusted": true
-    }
-   ],
-   "checkedAt": "2026-12-26T09:14:01Z"
-  },
-  "101093": {
-   "home": "Tottenham",
-   "away": "Bournemouth",
-   "items": [
-    {
-     "team": "Tottenham",
-     "text": "Tosin Adarabioyo är skadad och missar matchen mot Bournemouth den 26 december.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Tottenham",
-     "text": "Luca Williams-Barnett är tillgänglig för matchen mot Bournemouth den 26 december efter vila mot Liverpool.",
-     "source": "Tottenham Hotspur",
-     "url": "https://www.tottenhamhotspur.com/news/1272068/team-news-luca-available-latest-on-tosin-and-savio",
-     "date": "2026-12-22",
-     "trusted": true
-    },
-    {
-     "team": "Tottenham",
-     "text": "Xavi Simons är skadad och missar matchen mot Bournemouth den 26 december.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Tottenham",
-     "text": "Wilson Odobert är skadad och missar matchen mot Bournemouth den 26 december.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league",
-     "date": "2026-12-23",
+     "url": "https://www.premierleague.com/en/news/4814811/cherries-to-assess-hill-for-villa-fixture",
+     "date": "2026-12-31",
      "trusted": true
     },
     {
      "team": "Bournemouth",
-     "text": "Adam Smith, tidigare Tottenham-spelare, ser fram emot matchen mot Spurs den 26 december.",
-     "source": "AFC Bournemouth",
-     "url": "https://www.afcb.co.uk/news/2026/december/23/adam-smith-/",
-     "date": "2026-12-23",
-     "trusted": true
-    }
-   ],
-   "checkedAt": "2026-12-26T09:14:08Z"
-  },
-  "101090": {
-   "home": "Ipswich",
-   "away": "Brentford",
-   "items": [
-    {
-     "team": "Ipswich Town",
-     "text": "Leif Davis, Exequiel Palacios och Darnell Furlong är listade som skadade inför matchen mot Brentford den 26 december 2026.",
+     "text": "Ryan Christie är avstängd och missar matchen mot Aston Villa.",
      "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606/ultimas-lesiones-de-jugadores-de-la-premier-league-noticias-club-por-club",
-     "date": "2026-12-23",
+     "url": "https://www.premierleague.com/en/news/4814811/cherries-to-assess-hill-for-villa-fixture",
+     "date": "2026-12-31",
      "trusted": true
     },
     {
-     "team": "Ipswich Town",
-     "text": "Leif Davis, Exequiel Palacios och Darnell Furlong är listade som skadade inför matchen mot Brentford den 26 december 2026.",
+     "team": "Bournemouth",
+     "text": "Ben Gannon-Doak missar matchen mot Aston Villa på grund av hjärnskakningsprotokoll.",
      "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606",
-     "date": "2026-12-23",
+     "url": "https://www.premierleague.com/en/news/4814811/cherries-to-assess-hill-for-villa-fixture",
+     "date": "2026-12-31",
+     "trusted": true
+    },
+    {
+     "team": "Bournemouth",
+     "text": "Amine Adli förväntas vara tillgänglig efter sjukdom och kan spela mot Aston Villa.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4814811/cherries-to-assess-hill-for-villa-fixture",
+     "date": "2026-12-31",
+     "trusted": true
+    },
+    {
+     "team": "Aston Villa",
+     "text": "Victor Lindelöf och Leon Goretzka är osäkra inför matchen mot Bournemouth.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news?%24web_only=true",
+     "date": "2026-12-30",
+     "trusted": true
+    },
+    {
+     "team": "Aston Villa",
+     "text": "Amadou Onana är långtidsskadad och missar matchen mot Bournemouth.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news?%24web_only=true",
+     "date": "2026-12-30",
+     "trusted": true
+    },
+    {
+     "team": "Aston Villa",
+     "text": "Matteo Ruggeri är osäker inför matchen mot Bournemouth.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news?%24web_only=true",
+     "date": "2026-12-30",
+     "trusted": true
+    }
+   ],
+   "checkedAt": "2027-01-02T09:44:59Z"
+  },
+  "101958": {
+   "home": "Arsenal",
+   "away": "Ipswich",
+   "items": [
+    {
+     "team": "Arsenal",
+     "text": "Bukayo Saka har en lårskada.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premierleague",
+     "date": "2027-01-02",
+     "trusted": true
+    },
+    {
+     "team": "Ipswich",
+     "text": "Emersonn har en knäskada.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/latest-player-injuries",
+     "date": "2027-01-02",
+     "trusted": true
+    },
+    {
+     "team": "Ipswich",
+     "text": "Exequiel Palacios har en hamstringskada.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/latest-player-injuries",
+     "date": "2027-01-02",
+     "trusted": true
+    },
+    {
+     "team": "Ipswich",
+     "text": "Darnell Furlong har en knäskada.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/latest-player-injuries",
+     "date": "2027-01-02",
+     "trusted": true
+    }
+   ],
+   "checkedAt": "2027-01-02T09:45:03Z"
+  },
+  "101953": {
+   "home": "Brentford",
+   "away": "Crystal Palace",
+   "items": [
+    {
+     "team": "Brentford",
+     "text": "Mathias Jensen, Callum Wilson, Jannik Schuster, Nathan Collins, Rico Henry och Aaron Hickey är skadade och missar matchen mot Crystal Palace.",
+     "source": "Premier League injury news",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/",
+     "date": "2027-01-01",
      "trusted": true
     },
     {
      "team": "Brentford",
-     "text": "Christian Norgaard är listad som skadad inför matchen mot Ipswich Town den 26 december 2026.",
-     "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606/ultimas-lesiones-de-jugadores-de-la-premier-league-noticias-club-por-club",
-     "date": "2026-12-23",
+     "text": "Fabio Carvalho har fått intresse från Hull och Lyon, men tränare Keith Andrews vill behålla honom i klubben.",
+     "source": "Premier League transfer news",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "date": "2027-01-01",
      "trusted": true
     },
     {
      "team": "Brentford",
-     "text": "Christian Norgaard är listad som skadad inför matchen mot Ipswich Town den 26 december 2026.",
+     "text": "Mathias Jensen går in i de sista sex månaderna av sitt kontrakt i januari och kan prata med utländska klubbar.",
+     "source": "Premier League transfer news",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "date": "2027-01-01",
+     "trusted": true
+    },
+    {
+     "team": "Brentford",
+     "text": "Brentford förväntas vara lugna under transferfönstret, med fokus på att behålla sina bästa spelare.",
+     "source": "Premier League transfer news",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "date": "2027-01-01",
+     "trusted": true
+    },
+    {
+     "team": "Crystal Palace",
+     "text": "Inga specifika skador eller avstängningar rapporteras inför matchen mot Brentford.",
+     "source": "Premier League injury news",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/",
+     "date": "2027-01-01",
+     "trusted": true
+    },
+    {
+     "team": "Crystal Palace",
+     "text": "Inga tränarbyten eller förändringar i laguppställningen har rapporterats inför matchen mot Brentford.",
+     "source": "Premier League injury news",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news/",
+     "date": "2027-01-01",
+     "trusted": true
+    },
+    {
+     "team": "Crystal Palace",
+     "text": "Crystal Palace förväntas vara lugna under transferfönstret, med fokus på att behålla sina bästa spelare.",
+     "source": "Premier League transfer news",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "date": "2027-01-01",
+     "trusted": true
+    }
+   ],
+   "checkedAt": "2027-01-02T09:45:09Z"
+  },
+  "101964": {
+   "home": "Liverpool",
+   "away": "Coventry",
+   "items": [
+    {
+     "team": "Liverpool",
+     "text": "Virgil van Dijk har en knäskada och är osäker inför matchen mot Coventry.",
      "source": "Premier League",
-     "url": "https://www.premierleague.com/en/news/4450606",
-     "date": "2026-12-23",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
+     "date": "2027-01-01",
+     "trusted": true
+    },
+    {
+     "team": "Liverpool",
+     "text": "Bradley Barcola lider av kramp och kan miss matchen mot Coventry.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
+     "date": "2027-01-01",
+     "trusted": true
+    },
+    {
+     "team": "Liverpool",
+     "text": "Cody Gakpo är osäker inför matchen mot Coventry på grund av en okänd skada.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
+     "date": "2027-01-01",
+     "trusted": true
+    },
+    {
+     "team": "Liverpool",
+     "text": "Ryan Gravenberch har en hälskada och är tveksam till spel mot Coventry.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
+     "date": "2027-01-01",
      "trusted": true
     }
    ],
-   "checkedAt": "2026-12-26T09:14:14Z"
+   "checkedAt": "2027-01-02T09:45:14Z"
   },
-  "101108": {
-   "home": "Blackburn",
-   "away": "Birmingham",
+  "101959": {
+   "home": "Nottingham",
+   "away": "Fulham",
    "items": [
     {
-     "team": "Blackburn",
-     "text": "Sam Morsy är tillbaka efter sin tre matcher långa avstängning och är tillgänglig för spel mot Birmingham City.",
-     "source": "Blackburn Rovers FC",
-     "url": "https://www.rovers.co.uk/news/2026/december/23/dj-hopeful-of-a-returning-quintet-for-blues-bout/",
-     "date": "2026-12-23",
+     "team": "Fulham",
+     "text": "Benjamin Lecomte har en skada på hälsenan.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
+     "date": "2026-12-30",
      "trusted": true
     },
     {
-     "team": "Blackburn",
-     "text": "Kristi Montgomery och Andri Gudjohnsen har tränat denna vecka och förväntas vara tillgängliga för matchen mot Birmingham City.",
-     "source": "Blackburn Rovers FC",
-     "url": "https://www.rovers.co.uk/news/2026/december/23/dj-hopeful-of-a-returning-quintet-for-blues-bout/",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Blackburn",
-     "text": "Hayden Carter har återhämtat sig från sin hamstringskada och förväntas vara tillgänglig för spel mot Birmingham City.",
-     "source": "Blackburn Rovers FC",
-     "url": "https://www.rovers.co.uk/news/2026/december/23/dj-hopeful-of-a-returning-quintet-for-blues-bout/",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Blackburn",
-     "text": "Lewis Miller, som återhämtat sig från sin hälsena skada, är tillbaka i matchtruppen för första gången sedan februari.",
-     "source": "Blackburn Rovers FC",
-     "url": "https://www.rovers.co.uk/news/2026/december/23/dj-hopeful-of-a-returning-quintet-for-blues-bout/",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Birmingham",
-     "text": "Tomoki Iwata kan komma att starta efter att ha varit avbytare mot West Ham United senast.",
-     "source": "Blackburn Rovers FC",
-     "url": "https://www.rovers.co.uk/news/2026/december/25/preview--rovers-v-birmingham-city/",
-     "date": "2026-12-25",
-     "trusted": true
-    },
-    {
-     "team": "Birmingham",
-     "text": "Ethan Laird förväntas missa matchen mot Blackburn Rovers på grund av en knäskada, men förväntas vara tillbaka nästa månad.",
-     "source": "Blackburn Rovers FC",
-     "url": "https://www.rovers.co.uk/news/2026/december/25/preview--rovers-v-birmingham-city/",
-     "date": "2026-12-25",
-     "trusted": true
-    },
-    {
-     "team": "Birmingham",
-     "text": "Taylor Gardner-Hickman, tidigare utlånad till Blackburn Rovers, förväntas göra sin första återkomst till Ewood Park efter sin återkomst till Birmingham City.",
-     "source": "Blackburn Rovers FC",
-     "url": "https://www.rovers.co.uk/news/2026/december/25/preview--rovers-v-birmingham-city/",
-     "date": "2026-12-25",
-     "trusted": true
-    },
-    {
-     "team": "Birmingham",
-     "text": "Carlos Vicente och Paik Seung-Ho kan komma att starta efter att ha använts som avbytare mot West Ham United.",
-     "source": "Blackburn Rovers FC",
-     "url": "https://www.rovers.co.uk/news/2026/december/25/preview--rovers-v-birmingham-city/",
-     "date": "2026-12-25",
+     "team": "Fulham",
+     "text": "Oscar Bobb lider av en ljumskskada.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news",
+     "date": "2026-12-30",
      "trusted": true
     }
    ],
-   "checkedAt": "2026-12-26T09:14:24Z"
+   "checkedAt": "2027-01-02T09:45:19Z"
   },
-  "101109": {
-   "home": "Cardiff",
-   "away": "Millwall",
+  "101965": {
+   "home": "Sunderland",
+   "away": "Hull",
    "items": [
     {
-     "team": "Millwall",
-     "text": "Millwall reser till Cardiff City Stadium utan Dan Kelly och Josh Coburn, medan Zak Sturges status kommer att bedömas före matchen.",
-     "source": "Millwall FC",
-     "url": "https://www.millwallfc.co.uk/news/2026/december/24/preview---cardiff-city-v-millwall/",
-     "date": "2026-12-24",
+     "team": "Hull City",
+     "text": "Lewie Coyle har drabbats av en hjärnskakning och är otillgänglig för matchen mot Sunderland.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news?%24web_only=true",
+     "date": "2027-01-02",
      "trusted": true
     },
     {
-     "team": "Millwall",
-     "text": "Millwall och Charlton Athletic spelade oavgjort 1-1, med Jake Cooper som målskytt för Millwall.",
-     "source": "Millwall FC",
-     "url": "https://www.millwallfc.co.uk/news/2026/december/19/report---millwall-v-charlton-athletic/",
-     "date": "2026-12-19",
+     "team": "Hull City",
+     "text": "Tim Iroegbunam lider av en hamstringskada och kommer inte att spela mot Sunderland.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news?%24web_only=true",
+     "date": "2027-01-02",
+     "trusted": true
+    },
+    {
+     "team": "Hull City",
+     "text": "Matt Targett är otillgänglig för matchen mot Sunderland på grund av en skada.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news?%24web_only=true",
+     "date": "2027-01-02",
+     "trusted": true
+    },
+    {
+     "team": "Hull City",
+     "text": "Eliot Matazo har ådragit sig en korsbandsskada och kommer inte att spela mot Sunderland.",
+     "source": "Premier League",
+     "url": "https://www.premierleague.com/en/news/4450606/latest-premier-league-player-injuries-club-by-club-news?%24web_only=true",
+     "date": "2027-01-02",
      "trusted": true
     }
    ],
-   "checkedAt": "2026-12-26T09:14:29Z"
+   "checkedAt": "2027-01-02T09:45:23Z"
   },
-  "101107": {
-   "home": "Charlton",
-   "away": "Southampton",
+  "101943": {
+   "home": "Plymouth",
+   "away": "Luton",
    "items": [],
-   "checkedAt": "2026-12-26T09:14:33Z"
+   "checkedAt": "2027-01-02T09:45:27Z"
   },
-  "101105": {
-   "home": "Lincoln",
-   "away": "West Bromwich",
+  "101957": {
+   "home": "Cambridge",
+   "away": "Mansfield",
    "items": [],
-   "checkedAt": "2026-12-26T09:14:36Z"
+   "checkedAt": "2027-01-02T09:45:30Z"
   },
-  "101111": {
-   "home": "Stoke",
-   "away": "Wrexham",
+  "101950": {
+   "home": "Stockport",
+   "away": "Burton",
    "items": [],
-   "checkedAt": "2026-12-26T09:14:40Z"
+   "checkedAt": "2027-01-02T09:45:36Z"
   },
-  "101103": {
-   "home": "Preston",
-   "away": "Derby",
+  "101947": {
+   "home": "Northampton",
+   "away": "Bristol Rovers",
    "items": [],
-   "checkedAt": "2026-12-26T09:14:43Z"
+   "checkedAt": "2027-01-02T09:45:38Z"
   },
-  "101102": {
-   "home": "West Ham",
-   "away": "Norwich",
-   "items": [
-    {
-     "team": "West Ham",
-     "text": "Manor Solomon missar matchen mot Norwich på grund av en vristskada, men skadan är inte så allvarlig som först befarat.",
-     "source": "West Ham United FC",
-     "url": "https://www.whufc.com/en/news/team-news-or-parker-issues-positive-injury-update",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "West Ham",
-     "text": "Alphonse Areola och Kyle Walker-Peters har återupptagit full träning efter sina skador.",
-     "source": "West Ham United FC",
-     "url": "https://www.whufc.com/en/news/team-news-or-parker-issues-positive-injury-update",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "West Ham",
-     "text": "Edson Álvarez har återupptagit lätt individuell träning efter sin skada.",
-     "source": "West Ham United FC",
-     "url": "https://www.whufc.com/en/news/team-news-or-parker-issues-positive-injury-update",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "West Ham",
-     "text": "Jarrod Bowen påbörjar lätt individuell träning på gräsplanen i slutet av julveckan.",
-     "source": "West Ham United FC",
-     "url": "https://www.whufc.com/en/news/team-news-or-parker-issues-positive-injury-update",
-     "date": "2026-12-23",
-     "trusted": true
-    },
-    {
-     "team": "Norwich",
-     "text": "Jon Dahl Tomasson har utsetts till huvudtränare fram till säsongens slut, under förutsättning av internationell klarering och godkännande från FA och EFL.",
-     "source": "West Ham United FC",
-     "url": "https://www.whufc.com/en/news/free-scoring-for-much-of-the-season-or-norwich-city-analysed",
-     "date": "2026-12-24",
-     "trusted": true
-    }
-   ],
-   "checkedAt": "2026-12-26T09:14:51Z"
+  "101949": {
+   "home": "Gillingham",
+   "away": "Exeter",
+   "items": [],
+   "checkedAt": "2027-01-02T09:45:41Z"
+  },
+  "102052": {
+   "home": "Levante",
+   "away": "Valencia",
+   "items": [],
+   "checkedAt": "2027-01-02T09:45:44Z"
+  },
+  "102050": {
+   "home": "Brest",
+   "away": "Marseille",
+   "items": [],
+   "checkedAt": "2027-01-02T09:45:48Z"
   }
  }
 }
